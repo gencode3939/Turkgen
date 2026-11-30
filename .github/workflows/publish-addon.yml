@@ -15,7 +15,7 @@ jobs:
       contents: read
       pages: read
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
@@ -30,6 +30,11 @@ jobs:
         with:
           node-version: 22
       - run: node --test test/*.test.js
+      - name: Kool Türkiye yayın adaylarını yenile
+        run: node scripts/refresh-kool.js
+        env:
+          ANTHOLOGY_DIR: .upstream-anthology
+          KOOL_OUT: build/kool-resolved.json
       - run: node scripts/build-addon.js
         env:
           ANTHOLOGY_DIR: .upstream-anthology

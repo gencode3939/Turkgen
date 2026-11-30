@@ -34,13 +34,21 @@ Bu üçüncü taraf adresi Turkgen'e ait değildir.
    adresi Nuvio'ya ekleyin.
 
 İş akışı ayrıca varsayılan dalda her altı saatte bir çalışır. Her çalışmada
-sadece Anthology'nin güncel `main` deposundaki M3U listesini, statik yayın
-kayıtlarını ve `config.json` dosyasında adı geçen site adreslerini alır.
-Başka site aranmaz ve site sayfaları okunmaz. Depoda bu siteler için yeni adres
-bildirilirse `kaynaklar.json` güncellenir; bu adresler doğrulanmış veya oynanır
-yayın adresleri olarak gösterilmez. Depodaki yayın adayları birleştirilir;
-yinelenen adresler çıkarılır. `kool.ws/live/play/` gibi çözülmemiş yer tutucular
-oynatılabilir adresmiş gibi eklenmez. Adayı olmayan kanallar katalogda kalır.
+Anthology'nin güncel `main` listesini ve Kool'un Türkiye kanal kataloğunu alır.
+Kanalları kesin kimliklerle eşleştirir, eşleşmeyen yeni Türkiye kanallarını
+kataloğa ekler ve Kool'un yayın çözümleme servisinden doğrudan HLS adayları
+ister. Kool kataloğu erişilemezse Anthology'nin kayıtlı Kool kataloğuna döner.
+Kaynaklar aynı kanal için birleştirilir; eşleşmeyen veya çözülmeyen yer
+tutucular yayın adresi gibi gösterilmez. Derleme sonucu `kool-raporu.json`
+kaç adayın çözümlendiğini gösterir; bu sayı başarılı oynatma sayısı değildir.
+
+Bu **sunucusuz** yöntemde yayın kullanıcı cihazından kaynağa doğrudan bağlanır;
+bölgesel veya ağ engelini aşmaz. GitHub Pages geçici URL'leri en fazla altı
+saatlik aralıklarla yeniler, her oynatmada yeniden çözüm yapamaz. Süresi dolan,
+cihaz veya IP'ye bağlı olan ya da kısıtlı bir adrese yönelen akışlar
+çalışmayabilir. Tüm bölgelerde VPN'siz oynatma garanti edilemez. Çerez veya
+Authorization başlıkları kaydedilmez; ancak yayın URL'lerinin kendisi geçici
+imzalar içerebilir ve eklenti yayımlandığında herkes tarafından görülebilir.
 
 Dağıtımdan önce, her benzersiz doğrudan `.m3u8` adresine en fazla **bir GET
 isteği** gönderilir. Yönlendirme izlenmez; kontrol, HLS listesi başlangıcındaki
@@ -55,9 +63,8 @@ Bunlar yayın adresi değildir; yalnız `kaynaklar.json` içinde gösterilir, ya
 listesine eklenmez. Kayıt yedi gün sonra veya upstream adresi değişirse devreden
 çıkar. Güncel test kapsamı ve kısıtları `docs/kontrol-notlari.md` dosyasındadır.
 
-**Önemli sınırlar:** Yeni siteyi internette bağımsız aramaz; Anthology'nin kendi
-verisini güncellemesine bağlıdır. Yer tutucuları çözmek için site sayfalarını
-incelemez. Bu nedenle tüm kanalların çalışması garanti edilemez. Bağlantılar
+**Önemli sınırlar:** Yeni siteyi internette bağımsız aramaz; kaynakların kendi
+katalog ve çözümleme servislerine bağlıdır. Site sayfalarını incelemez. Bu nedenle tüm kanalların çalışması garanti edilemez. Bağlantılar
 süresi dolmuş olabilir, coğrafi kısıtlamalar veya yetkilendirme isteyebilir.
 GitHub Actions/Pages etkinleştirilmediyse veya iş akışı başarısızsa adres
 güncellenmez. Reklamlar kaldırılmaz, DRM aşılmaz. Yalnızca erişim yetkiniz olan
@@ -78,6 +85,7 @@ node scripts/build-addon.js
 dizine indirin; ardından erişim izni olan bir ağdan kontrolü çalıştırabilirsiniz:
 
 ```sh
+ANTHOLOGY_DIR=/path/to/anthology node scripts/refresh-kool.js
 ANTHOLOGY_DIR=/path/to/anthology node scripts/build-addon.js
 node scripts/check-streams.js
 ```

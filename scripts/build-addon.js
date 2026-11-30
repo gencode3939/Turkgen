@@ -44,7 +44,7 @@ function meta(ch) {
   return { id: ch.id, type: 'tv', name: ch.name, poster: ch.logo, background: ch.logo,
     description: ch.group + ' • ' + ch.name + ' Canlı', genres: [ch.group], videos: [{id: ch.id, title: ch.name}] };
 }
-function streams(ch, upstream, captured) {
+function streams(ch, upstream, captured, koolStreams) {
   const result = [], seen = new Set();
   function append(s) {
     if (!s || !safeWebUrl(s.url) || seen.has(s.url)) return;
@@ -60,6 +60,7 @@ function streams(ch, upstream, captured) {
     append({ name: 'Turkgen Canlı TV', title: ch.name + (index ? ' • Yedek ' + index : ' • Canlı'), url, headers,
       behaviorHints: {isLive: true, proxyHeaders: {request: headers}} });
   }
+  if (koolStreams && Array.isArray(koolStreams[ch.id])) koolStreams[ch.id].forEach(append);
   const candidateFiles = [];
   if (upstream) candidateFiles.push(path.join(upstream, 'stremio', 'stream', 'tv', ch.id + '.json'));
   for (const file of candidateFiles) {
@@ -75,6 +76,10 @@ function streams(ch, upstream, captured) {
     }
   }
   return result;
+}
+function freshKoolData(data, now = Date.now()) {
+  const time = Date.parse(data && data.generatedAt || '');
+  return Number.isFinite(time) && time <= now + 30000 && now - time <= 6 * 60 * 60 * 1000 ? data : null;
 }
 function applySiteObservations(sources, updates, now = Date.now()) {
   const result = {...sources}, used = {};
@@ -96,11 +101,17 @@ const categories = [
   ['belgesel_cocuk', '🦁 Belgesel ve Çocuk', c => /BELGESEL/i.test(c.group)],
   ['sinema', '🎬 Sinema', c => /SİNEMA|SINEMA/i.test(c.group)],
   ['muzik', '🎵 Müzik ve Eğlence', c => /MÜZİK|MUZIK/i.test(c.group)],
-  ['yerel_diger', '📍 Yerel ve Diğer', c => /YEREL|DİĞER|DIGER/i.test(c.group)]
+  ['yerel_diger', '📍 Yerel ve Diğer', c => /YEREL|DİĞER|DIGER/i.test(c.group)],
+  ['kool_turkiye', '📡 Kool Türkiye', (c,kool) => c.group === '🇹🇷 KOOL TV' || !!(kool && Array.isArray(kool[c.id]) && kool[c.id].length)]
 ];
-function build({playlist, out, upstream, captured}) {
+function build({playlist, out, upstream, captured, koolStreams, extraChannels, koolReport}) {
   const channels = parsePlaylist(fs.readFileSync(playlist, 'utf8'));
   if (channels.length < 100) throw new Error('Playlist appears incomplete (' + channels.length + ' channels); refusing to publish.');
+  const existing = new Set(channels.map(c => c.id));
+  for (const c of Array.isArray(extraChannels) ? extraChannels : []) {
+    if (!c || !/^tv:kool_[0-9a-f]{16}$/.test(c.id) || existing.has(c.id) || typeof c.name !== 'string' || !c.name.trim() || c.name.length > 200) continue;
+    channels.push({id:c.id,name:c.name,logo:safeWebUrl(c.logo) ? c.logo : '',group:'🇹🇷 KOOL TV',urls:[]}); existing.add(c.id);
+  }
   const target = path.resolve(out);
   if (target === path.parse(target).root || target === process.cwd()) throw new Error('Refusing to overwrite project or filesystem root');
   fs.rmSync(target, {recursive: true, force: true});
@@ -109,6 +120,7 @@ function build({playlist, out, upstream, captured}) {
     description: 'Anthology canlı TV kanal listesi ve yayın kaynakları', resources: ['catalog', 'meta', 'stream'],
     types: ['tv', 'channel'], idPrefixes: ['tv:'], catalogs: categories.map(([id,name]) => ({type: 'tv', id, name}))};
   write(out, 'manifest.json', manifest);
+  if (koolReport) write(out, 'kool-raporu.json', {generatedAt:koolReport.generatedAt, catalogSource:koolReport.catalogSource, mappedChannels:koolReport.mappedChannels, attempted:koolReport.attempted, resolved:koolReport.resolved, extraChannels:Array.isArray(extraChannels) ? extraChannels.length : 0, note:'Çözümlenen adresler oynatılabilirlik veya bölgesel erişim garantisi değildir.'});
   if (upstream) {
     const configFile = path.join(upstream, 'config.json');
     if (fs.existsSync(configFile)) {
@@ -124,13 +136,13 @@ function build({playlist, out, upstream, captured}) {
     }
   }
   for (const [id, , match] of categories) {
-    const metas = channels.filter(match).map(meta);
+    const metas = channels.filter(c => match(c,koolStreams)).map(meta);
     write(out, `catalog/tv/${id}.json`, {metas});
     write(out, `catalog/tv/${id}/skip=0.json`, {metas});
   }
   let withSources = 0;
   for (const ch of channels) {
-    const m = meta(ch), entries = streams(ch, upstream, captured);
+    const m = meta(ch), entries = streams(ch, upstream, captured, koolStreams);
     if (entries.length) withSources++;
     for (const type of ['tv', 'channel', 'series']) for (const id of new Set([ch.id, encodeURIComponent(ch.id)])) {
       write(out, `meta/${type}/${id}.json`, {meta:m});
@@ -145,8 +157,12 @@ if (require.main === module) {
     const playlist = upstream ? path.join(upstream, 'providers/M3U/Liste/canli.m3u') : 'vendor/anthology-live/providers/M3U/Liste/canli.m3u';
     const captureFile = process.env.CAPTURED_STREAMS_FILE || 'build/captured-streams.json';
     const captured = fs.existsSync(captureFile) ? JSON.parse(fs.readFileSync(captureFile, 'utf8')) : undefined;
-    const result = build({playlist, out: process.env.ADDON_OUT || 'build/addon', upstream, captured});
+    const koolFile = process.env.KOOL_STREAMS_FILE || 'build/kool-resolved.json';
+    const previousKool = fs.existsSync(koolFile) ? JSON.parse(fs.readFileSync(koolFile, 'utf8')) : null;
+    const koolData = freshKoolData(previousKool) || {};
+    if (previousKool && !koolData.generatedAt) console.warn('Kool kayıtları altı saatten eski veya geçersiz; kullanılmadı.');
+    const result = build({playlist, out: process.env.ADDON_OUT || 'build/addon', upstream, captured, koolStreams:koolData.streams, extraChannels:koolData.extraChannels, koolReport:koolData.generatedAt ? koolData : undefined});
     console.log(`${result.channels} kanal, ${result.withSources} kaynaklı kanal. Kaynakların oynatılabilirliği bu işlemle doğrulanmaz.`);
   } catch (error) { console.error(error.message); process.exitCode = 1; }
 }
-module.exports = {parsePlaylist, safeWebUrl, streams, build, applySiteObservations};
+module.exports = {parsePlaylist, safeWebUrl, streams, build, applySiteObservations, freshKoolData};

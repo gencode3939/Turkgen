@@ -17,3 +17,11 @@ Hiçbir yeni site adresi doğrudan yayın URL'si olarak eklenmedi.
 
 Çalışma ortamı, Playwright/Chromium'dan bu yayın sunucularına bağlantıyı
 kapatmaktadır. Dolayısıyla bu rapor Nuvio'da gerçek oynatma testi değildir.
+
+## Kool doğrudan erişim denemesi
+
+30 Kasım 2026'da web aracı üzerinden Kool Türkiye kataloğu alındı ve TRT 1
+varyantı için Kool çözümleme servisi bir HLS adresi döndürdü. Bu adresin HLS
+playlist yanıtı da alındı; medya parçaları ve Nuvio'da oynatma sınanmadı.
+Bu tek örnek diğer kanallar, kullanıcı ağları veya ülkeleri için erişim
+garantisi değildir. Geçici adres rapora kaydedilmedi.
