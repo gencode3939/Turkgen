@@ -2,9 +2,9 @@
 
 Bu statik Stremio uyumlu eklentinin kanal kataloğu [Anthology](https://github.com/falsisdev/anthology) listesinin `bc4f891fb6ac0b888674cf5660d2026b3bc97ba6` sürümündeki 388 kanalına dayanır. TürkSinema, NetTV ve önceki Türkmen TV veri ve üretim yolu kaldırıldı. S1, S2 vb. kullanıcı tarafından seçilen alternatiflerdir; otomatik geçiş yoktur.
 
-**Tüm yayınlar çalışır değildir ve proje tamamlanmamıştır.** 30 Kasım 2026'da Anthology listesinden seçilen 79 kanalın 83 adresi HLS playlist yanıtı verdi; bu, yayın segmentinin alınabildiği veya videonun oynadığı anlamına gelmez. Geri kalan 309 kanalın bu sürümde kaynağı yoktur. S1 ve S2 aynı sağlayıcının farklı varyantları olabilir; bağımsız yedek değildir. Adresler, yetkiler ve bölgesel koşullar değişebilir. Nuvio cihazında uyum ve oynatma denenmedi. Tarayıcıdaki TRT 1, TGRT Haber ve Beyaz TV HLS oynatma denemesi ağın bağlantıyı kapatması nedeniyle başarısız oldu; bu, söz konusu yayınların kullanıcının ağında da bozuk olduğunu göstermez.
+**Tüm yayınlar çalışır değildir ve proje tamamlanmamıştır.** 30 Kasım 2026'da Anthology listesinden seçilen 80 kanalın 84 adresi HLS playlist yanıtı verdi; bu, yayın segmentinin alınabildiği veya videonun oynadığı anlamına gelmez. Geri kalan 308 kanalın bu sürümde kaynağı yoktur. S1 ve S2 aynı sağlayıcının farklı varyantları olabilir; bağımsız yedek değildir. Adresler, yetkiler ve bölgesel koşullar değişebilir. Nuvio cihazında uyum ve oynatma denenmedi. Tarayıcıdaki TRT 1, TGRT Haber ve Beyaz TV HLS oynatma denemesi ağın bağlantıyı kapatması nedeniyle başarısız oldu; bu, söz konusu yayınların kullanıcının ağında da bozuk olduğunu göstermez.
 
-`data/playlist-checks.json` yalnız bireysel playlist gözlemlerini içerir. `addon/` bu gözlemlerle oluşturulan **statik** anlık görüntüdür ve kendiliğinden güncellenmez. Daha fazla kaynak eklenmeden önce her URL için kanal eşleşmesi, erişim izni ve oynatma kontrolü yapılmalıdır; kişisel hesap bilgileri veya kalıcı olmayan yetkilendirme tokenları eklenmemelidir.
+`data/playlist-checks.json` yalnız bireysel playlist gözlemlerini içerir. `addon/` bu gözlemlerle oluşturulan **statik** anlık görüntüdür ve kendiliğinden güncellenmez. Kanal eşleşmesi, erişim izni ve oynatma her adres için ayrıca doğrulanmalıdır; kişisel hesap bilgileri veya kalıcı olmayan yetkilendirme tokenları eklenmemelidir.
 
 ## Kontrol ve derleme
 
@@ -15,3 +15,9 @@ GitHub Actions dosyası bu kontrolü ve Pages dağıtımını planlar, ama **Pag
 Kanal verilerinin kaynağı [Anthology](https://github.com/falsisdev/anthology), lisansı `vendor/anthology/LICENSE` (GPL-3.0). Yayınların erişim ve kullanım hakları ilgili sağlayıcılara bağlıdır.
 
 Bu dalda workflow elle başlatılmak istendiğinde GitHub workflow API 404 döndürdü; test işlemi uzakta çalıştırılmadı. Bölge engeli ekranına yönlenen TLC/DMAX adayları eklenmedi.
+
+## 30 Kasım 2026: sağlayıcı incelemesi
+
+Anthology adreslerinden yönlenen Mahsun ve Selçuk sayfaları açıldı; eski Mahsun kanal ID denemesi geçersiz yanıt verdi ve Selçuk'ta doğrudan oynatılabilir adres doğrulanamadı. Taraftarium API yanıt verdi ancak örnek yayın adresleri bu ortamda HTTP 500 döndürdü; oynatıcı da manifest hatası bildirdi ve site Türkiye bölge kısıtı belirtiyor. Alemdar ve Papaz sayfalarına erişim denemeleri HTTP 500 ile sonuçlandı. Bunlar yayınların başka bir ağda kesinlikle çalışmadığını kanıtlamaz; doğrulanmamış adresler eklenmedi.
+
+FB TV için Anthology kanal kimliği korunarak, [Fenerbahçe'nin resmi canlı sayfasında](https://www.fenerbahce.org/fbtv) görülen doğrudan HLS adresi eklendi. Ana ve medya playlistleri yanıt verdi; segment ve görüntü oynatımı doğrulanamadı. Bu nedenle kaynak yalnızca denenebilecek bir adaydır, çalışıyor garantisi değildir.

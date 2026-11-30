@@ -581,6 +581,14 @@
       "observedOn": "2026-11-30",
       "check": "hls-playlist-only",
       "playbackVerified": false
+    },
+    {
+      "channelId": "FBTV.tr",
+      "url": "https://fbtv.fenerbahce.org/fenerbahcetv.stream/playlist.m3u8",
+      "check": "hls-playlist-only",
+      "playbackVerified": false,
+      "observedOn": "2026-11-30",
+      "provenance": "https://www.fenerbahce.org/fbtv"
     }
   ]
 }
