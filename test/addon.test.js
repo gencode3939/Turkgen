@@ -36,3 +36,22 @@ test('merged reports do not refresh expired individual observations',()=>{
  const report={observedAt:'2026-11-30T11:59:00Z',results:[{...src,status:'decoded-video',observedAt:'2026-11-30T04:00:00Z'}]};
  assert.equal(mergeReports([report],[src],now).results.length,0);assert.equal(loadProbeReport(report,now).length,0);
 });
+
+test('sports candidates are marked separately and filtered by video reports',()=>{
+  const sport={id:'SSport.tr',name:'S Sport',group:'🇹🇷 SPOR KANALLARI'};
+  const candidate={channelId:sport.id,url:'https://example.com/s.m3u8',check:'unverified-candidate'};
+  assert.equal(assignSources([sport],[candidate]).get(sport.id).length,1);
+  assert.equal(assignSources([{...sport,group:'HABER'}],[candidate]).size,0);
+  assert.equal(assignSources([sport],[candidate],[]).size,0);
+  assert.equal(assignSources([sport],[candidate],[{...candidate,status:'decoded-video'}]).size,1);
+});
+test('headers are limited, sanitized and Origin normalized',()=>{
+  const {safeHeaders}=require('../scripts/build-addon');
+  assert.deepEqual(safeHeaders({'User-Agent':'agent','Origin':'https://example.com/','Referer':'https://example.com/page','Cookie':'secret','Authorization':'secret','Accept':'ok\r\nInjected: yes'}),{'User-Agent':'agent','Origin':'https://example.com','Referer':'https://example.com/page'});
+  assert.deepEqual(safeHeaders({'Origin':'file:///etc/passwd','Referer':'https://user:pass@example.com/'}),{});
+});
+test('sports dataset has no embedded auth or opaque Kool URLs and only sports channel ids',()=>{
+  const {sources}=require('../data/sports-candidates.json');const sports=new Set(require('../data/channels.json').channels.filter(c=>c.group.includes('SPOR KANALLARI')).map(c=>c.id));
+  assert.ok(sources.length>0);
+  for(const s of sources){const u=new URL(s.url);assert.ok(sports.has(s.channelId));assert.equal(s.check,'unverified-candidate');assert.equal(safeUrl(s.url),true);assert.ok(u.pathname.split('/').every(p=>p.length<=70));assert.notEqual(s.provider.match(/Kool/i)?.[0],'Kool');}
+});

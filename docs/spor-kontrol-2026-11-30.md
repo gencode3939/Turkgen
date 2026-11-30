@@ -1,6 +1,6 @@
 # Spor yayınları kontrolü — 30 Kasım 2026
 
-Bu kayıt, yaklaşık 21:00–21:06 UTC arasında sayfa/playlist okuyucusuyla yapılan sınırlı gözlemleri özetler. Playlist yanıtı, video segmentinin indirildiğini veya çözüldüğünü, doğru içeriğin göründüğünü, izleme hakkını ya da kullanıcı cihazında oynatmayı kanıtlamaz. Bu ortamda yayın sunucularına doğrudan erişim kısıtlıdır; FFmpeg kurulu değildir. Video segmenti denemelerinde okuyucu hata verdi. Aşağıdaki sonuçlar başka ağlarda farklı olabilir.
+Bu kayıt, yaklaşık 21:00–21:06 UTC arasında sayfa/playlist okuyucusuyla yapılan sınırlı gözlemleri özetler. Sonraki kullanıcı isteği üzerine, aşağıda önceki kontrolde eklenmediği belirtilen bazı spor adresleri de daha sonra doğrulanmamış aday etiketiyle statik eklentiye eklenmiştir; kontrol sonuçları değişmemiştir. Playlist yanıtı, video segmentinin indirildiğini veya çözüldüğünü, doğru içeriğin göründüğünü, izleme hakkını ya da kullanıcı cihazında oynatmayı kanıtlamaz. Bu ortamda yayın sunucularına doğrudan erişim kısıtlıdır; FFmpeg kurulu değildir. Video segmenti denemelerinde okuyucu hata verdi. Aşağıdaki sonuçlar başka ağlarda farklı olabilir.
 
 ## Anthology'deki dinamik spor sağlayıcıları
 

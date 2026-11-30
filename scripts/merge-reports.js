@@ -24,7 +24,7 @@ function mergeReports(reports, sources, now=Date.now(), maxAge=6*60*60*1000) {
 if(require.main===module){
   try{
     const files=process.argv.slice(2);if(!files.length)throw Error('Kullanım: node scripts/merge-reports.js rapor1.json rapor2.json ...');
-    const sources=JSON.parse(fs.readFileSync('data/playlist-checks.json','utf8')).sources;
+    const sources=require('./build-addon').loadSources();
     const reports=files.map(f=>JSON.parse(fs.readFileSync(f,'utf8')));
     const out=mergeReports(reports,sources);fs.mkdirSync('build',{recursive:true});fs.writeFileSync('build/merged-probe.json',JSON.stringify(out,null,2));
     console.log(`${out.results.length} kaynak için güncel sonuç birleştirildi.`);
