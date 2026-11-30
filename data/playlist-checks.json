@@ -308,6 +308,279 @@
       "observedOn": "2026-11-30",
       "check": "hls-playlist-only",
       "playbackVerified": false
+    },
+    {
+      "channelId": "Kanal7Avrupa.tr",
+      "url": "https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "EuroD.tr",
+      "url": "https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "TJKTV.tr",
+      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "TayTV.tr",
+      "url": "https://duhnet.hipodrom.com/S2/HLS_LIVE/mislitaynp/playlist.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "RealMadridTV.tr",
+      "url": "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "RedBullTV.tr",
+      "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "SportFishingTV.tr",
+      "url": "https://streams.sofast.tv/ptnr-yupptv/title-SPORT-FISHING-TV-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "UlkeTV.tr",
+      "url": "https://livetv.radyotvonline.net/kanal7live/ulketv/chunklist.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "FinansTurk.tr",
+      "url": "https://yayin30.haber100.com/live/finansturk/playlist.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "BBCNews.tr",
+      "url": "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/pc_hd_abr_v2.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "CBSNews.tr",
+      "url": "https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "France24.tr",
+      "url": "https://amg00106-france24-france24-samsunguk-qvpp8.amagi.tv/playlist/amg00106-france24-france24-samsunguk/playlist.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "ReutersTV.tr",
+      "url": "https://amg00453-reuters-amg00453c1-samsung-de-2111.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-samsungde/playlist.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "MinikaCocuk.tr",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "MinikaGo.tr",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "TRTEBAIlkokul.tr",
+      "url": "https://tv-e-okul00.medya.trt.com.tr/master.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "TRTEBAOrtaokul.tr",
+      "url": "https://tv-e-okul01.medya.trt.com.tr/master.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "TRTEBALise.tr",
+      "url": "https://tv-e-okul02.medya.trt.com.tr/master.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "TRTDiyanetCocuk.tr",
+      "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "CiftciTV.tr",
+      "url": "https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "KralPopTV.tr",
+      "url": "https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "PowerTurkTV.tr",
+      "url": "https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "PowerTV.tr",
+      "url": "https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "Number1TV.tr",
+      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "TRTMuzik.tr",
+      "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "PowerDance.tr",
+      "url": "https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "PowerLove.tr",
+      "url": "https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "DreamTurk.tr",
+      "url": "https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "ShowMax.tr",
+      "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "Number1Ask.tr",
+      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "Number1Turk.tr",
+      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/playlist.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "Number1Dance.tr",
+      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "StarTV.tr",
+      "url": "https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "KanalD.tr",
+      "url": "https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "Kanal24.tr",
+      "url": "https://turkmedya-live.ercdn.net/tv24/tv24.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "KanalAvrupa.tr",
+      "url": "https://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/index.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "PowerturkTaptaze.tr",
+      "url": "https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "PowerturkSlow.tr",
+      "url": "https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
+    },
+    {
+      "channelId": "PowerturkAkustik.tr",
+      "url": "https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8",
+      "observedOn": "2026-11-30",
+      "check": "hls-playlist-only",
+      "playbackVerified": false
     }
   ]
 }

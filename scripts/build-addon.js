@@ -51,5 +51,14 @@ function build(channels, sources, out, report) {
   fs.rmSync(dest,{recursive:true,force:true});fs.renameSync(temp,dest);
   return {channels:metas.length,channelsWithSources:selected.size,sources:sourceCount};
 }
-if(require.main===module){try{const channels=JSON.parse(fs.readFileSync(path.join(ROOT,'data/channels.json'),'utf8')).channels;const sources=JSON.parse(fs.readFileSync(path.join(ROOT,'data/playlist-checks.json'),'utf8')).sources;const report=process.env.PROBE_REPORT?JSON.parse(fs.readFileSync(process.env.PROBE_REPORT,'utf8')).results:null;console.log(build(channels,sources,process.env.ADDON_OUT || 'build/addon',report));}catch(e){console.error(e.message);process.exitCode=1;}}
-module.exports={safeUrl,channelMap,assignSources,build};
+function loadProbeReport(report, now=Date.now()) {
+  const time=Date.parse(report?.observedAt);
+  if (!Number.isFinite(time) || time > now+30000 || now-time > 6*60*60*1000 || !Array.isArray(report.results)) throw Error('Video kontrol raporu geçersiz veya 6 saatten eski');
+  return report.results.filter(r=>{
+    if (!r || typeof r !== 'object') return false;
+    const observed=r?.observedAt === undefined ? time : Date.parse(r.observedAt);
+    return Number.isFinite(observed) && observed <= now+30000 && observed <= time+30000 && now-observed <= 6*60*60*1000;
+  });
+}
+if(require.main===module){try{const channels=JSON.parse(fs.readFileSync(path.join(ROOT,'data/channels.json'),'utf8')).channels;const sources=JSON.parse(fs.readFileSync(path.join(ROOT,'data/playlist-checks.json'),'utf8')).sources;const report=process.env.PROBE_REPORT?loadProbeReport(JSON.parse(fs.readFileSync(process.env.PROBE_REPORT,'utf8'))):null;console.log(build(channels,sources,process.env.ADDON_OUT || 'build/addon',report));}catch(e){console.error(e.message);process.exitCode=1;}}
+module.exports={safeUrl,channelMap,assignSources,build,loadProbeReport};

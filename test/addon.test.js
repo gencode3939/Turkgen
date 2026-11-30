@@ -11,3 +11,28 @@ test('probe counts decoded frames and does not claim an empty result',async()=>{
   const dir=fs.mkdtempSync(path.join(os.tmpdir(),'turkgen-test-'));const executable=path.join(dir,'ffmpeg');const old=process.env.PATH;
   try {process.env.PATH=dir;fs.writeFileSync(executable,'#!/bin/sh\nprintf "frame=1\\n"\n',{mode:0o755});assert.equal((await probe({channelId:'x',url:'https://example.com/a.m3u8'},1000)).status,'decoded-video');fs.writeFileSync(executable,'#!/bin/sh\nexit 0\n',{mode:0o755});assert.equal((await probe({channelId:'x',url:'https://example.com/a.m3u8'},1000)).status,'inconclusive');}finally{process.env.PATH=old;fs.rmSync(dir,{recursive:true,force:true});}
 });
+
+test('old or future playback reports cannot be used for a fresh build',()=>{
+  const {loadProbeReport}=require('../scripts/build-addon');const now=Date.parse('2026-11-30T12:00:00Z');
+  assert.throws(()=>loadProbeReport({observedAt:'2026-11-29T12:00:00Z',results:[]},now));
+  assert.throws(()=>loadProbeReport({observedAt:'2026-12-01T12:00:00Z',results:[]},now));
+  assert.deepEqual(loadProbeReport({observedAt:'2026-11-30T11:00:00Z',results:[]},now),[]);
+});
+test('merge only known fresh pairs and prefer newer, cautious results',()=>{
+  const {mergeReports}=require('../scripts/merge-reports');const now=Date.parse('2026-11-30T12:00:00Z');
+  const src=source('TRT1.tr','https://example.com/a.m3u8');const unknown=source('other','https://example.com/b.m3u8');
+  const r=mergeReports([
+    {observedAt:'2026-11-30T10:00:00Z',results:[{...src,status:'decoded-video'},{...unknown,status:'decoded-video'}]},
+    {observedAt:'2026-11-30T11:00:00Z',results:[{...src,status:'inconclusive'}]},
+    {observedAt:'2026-11-29T11:00:00Z',results:[{...src,status:'decoded-video'}]},
+    {observedAt:'2026-12-01T11:00:00Z',results:[{...src,status:'decoded-video'}]}
+  ],[src],now);
+  assert.equal(r.results.length,1);assert.equal(r.results[0].status,'inconclusive');
+});
+
+test('merged reports do not refresh expired individual observations',()=>{
+ const {mergeReports}=require('../scripts/merge-reports'); const {loadProbeReport}=require('../scripts/build-addon');
+ const now=Date.parse('2026-11-30T12:00:00Z');const src=source('TRT1.tr','https://example.com/a.m3u8');
+ const report={observedAt:'2026-11-30T11:59:00Z',results:[{...src,status:'decoded-video',observedAt:'2026-11-30T04:00:00Z'}]};
+ assert.equal(mergeReports([report],[src],now).results.length,0);assert.equal(loadProbeReport(report,now).length,0);
+});
