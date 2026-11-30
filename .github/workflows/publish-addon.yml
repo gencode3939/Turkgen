@@ -1,4 +1,4 @@
-name: Canlı TV eklentisini yayınla
+name: Türkmen TV adaylarını oluştur
 on:
   push:
     branches: [main]
@@ -15,34 +15,20 @@ jobs:
       contents: read
       pages: read
     runs-on: ubuntu-latest
-    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - uses: actions/checkout@v4
-        with:
-          repository: falsisdev/anthology
-          ref: main
-          path: .upstream-anthology
-          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node --test test/*.test.js
-      - name: Kool Türkiye yayın adaylarını yenile
-        run: node scripts/refresh-kool.js
-        env:
-          ANTHOLOGY_DIR: .upstream-anthology
-          KOOL_OUT: build/kool-resolved.json
-      - run: node scripts/build-addon.js
-        env:
-          ANTHOLOGY_DIR: .upstream-anthology
-          ADDON_OUT: build/addon
-      - name: Kaynak adreslerini tek istekle kontrol et
-        run: node scripts/check-streams.js
-        env:
-          ADDON_OUT: build/addon
+      - run: npm test
+      - name: SeyirTURK listesini indir
+        run: |
+          mkdir -p build
+          curl --fail --location --retry 3 'https://iptv-org.github.io/iptv/languages/tur.m3u' -o build/tur.m3u
+          curl --fail --location --retry 3 'https://raw.githubusercontent.com/Adnan4161/TvCanli41/refs/heads/main/%40Kargo1975_Saraydorf_de_rectv_%20txt.m3u' -o build/nettv.m3u
+      - run: npm run build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

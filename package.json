@@ -1,15 +1,10 @@
 {
-  "name": "turkgen-canlitv",
-  "version": "0.2.0",
+  "name": "turkmen-tv",
+  "version": "2.0.0",
   "private": true,
-  "description": "Anthology tabanlı canlı TV eklentisi ve isteğe bağlı tarayıcı denetimi",
+  "description": "TürkSinema kaynaklarından statik, kısmi canlı TV eklentisi",
   "scripts": {
     "test": "node --test test/*.test.js",
-    "build": "node scripts/build-addon.js",
-    "capture": "node scripts/capture-stream.js"
-  },
-  "dependencies": {
-    "@ghostery/adblocker-playwright": "2.20.3",
-    "playwright": "1.65.1"
+    "build": "node scripts/build-addon.js"
   }
 }
