@@ -7,18 +7,22 @@ Film/dizi sağlayıcıları dahil değildir.
 
 ## Nuvio kurulumu
 
-Turkgen adresinin kullanılabilmesi için önce bu kodun GitHub Pages üzerinde
-yayımlanması gerekir. `gencode3939/Turkgen` deposu için beklenen adres:
+Turkgen'in mevcut daldan sunulan **statik anlık görüntü** adresi:
 
 ```text
-https://gencode3939.github.io/Turkgen/manifest.json
+https://raw.githubusercontent.com/gencode3939/Turkgen/arena/c0207d86-turkgen/addon/manifest.json
 ```
 
-Bu adres **yayınlama tamamlanana kadar çalışmaz**. Yayınlandıktan sonra Nuvio'da
-**Eklentiler / Addons → Eklenti ekle** bölümüne girin. Bu adres bir Stremio
-uyumlu addon manifestidir; Nuvio'nun ayrı **Pluginler → Depo Ekle** bölümü için
-olan JavaScript plugin manifesti değildir. Canlı kanalları ve yayınlarını aynı
-addon sağlar; ayrıca Anthology eklentisi yüklemek zorunlu değildir.
+Nuvio'da **Eklentiler / Addons → Eklenti ekle** bölümüne girin. Bu adres bir
+Stremio uyumlu addon manifestidir; **Pluginler → Depo Ekle** bölümü için
+olan JavaScript plugin manifesti değildir. Kod, katalog ve yayınlar bu dalda
+`addon/` altında sunulur. Bu görüntü otomatik güncellenmez; geçici bağlantılar
+süresi dolduğunda çalışmayabilir. Tüm kanallarda veya tüm bölgelerde oynatma
+garantisi yoktur. Gerçek oynatmayı kullandığınız cihaz ve ağda kontrol edin.
+
+Otomatik yayın için planlanan GitHub Pages adresi:
+`https://gencode3939.github.io/Turkgen/manifest.json`. Pages etkinleştirilip
+başarılı dağıtım yapılmadan bu adres kullanılamaz.
 
 Yayınlama tamamlanana kadar upstream Anthology'nin mevcut eklentisi kullanılabilir:
 `https://falsisdev.github.io/anthology/stremio/manifest.json`.
@@ -33,7 +37,7 @@ Bu üçüncü taraf adresi Turkgen'e ait değildir.
    `github-pages` dağıtımının başarılı olduğundan emin olun. Ardından yukarıdaki
    adresi Nuvio'ya ekleyin.
 
-İş akışı ayrıca varsayılan dalda her altı saatte bir çalışır. Her çalışmada
+Pages iş akışı, etkinleştirildikten ve varsayılan dala alındıktan sonra her altı saatte bir çalışır; yukarıdaki ham GitHub anlık görüntüsünü otomatik güncellemez. Her çalışmada
 Anthology'nin güncel `main` listesini ve Kool'un Türkiye kanal kataloğunu alır.
 Kanalları kesin kimliklerle eşleştirir, eşleşmeyen yeni Türkiye kanallarını
 kataloğa ekler ve Kool'un yayın çözümleme servisinden doğrudan HLS adayları
@@ -69,6 +73,14 @@ süresi dolmuş olabilir, coğrafi kısıtlamalar veya yetkilendirme isteyebilir
 GitHub Actions/Pages etkinleştirilmediyse veya iş akışı başarısızsa adres
 güncellenmez. Reklamlar kaldırılmaz, DRM aşılmaz. Yalnızca erişim yetkiniz olan
 yayınları kullanın.
+
+## Ham bağlantının güncellenmesi
+
+`addon/`, Pages erişimi yokken kurulum bağlantısının çalışabilmesi için Git'te
+tutulan üretilmiş statik çıktıdır. Kaynaklardan yeniden üretmek için Kool
+yenilemesi ve `ADDON_OUT=addon` ile derleme yapıp bu dala commit/push gerekir.
+Canlı kaynaklara erişim olmadan oluşan görüntü Kool akışlarını yenileyemez;
+GitHub Actions/Pages dağıtımı bu dosyaları bu dala otomatik yazmaz.
 
 ## Geliştirme ve test
 

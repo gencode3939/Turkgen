@@ -102,7 +102,7 @@ const categories = [
   ['sinema', '🎬 Sinema', c => /SİNEMA|SINEMA/i.test(c.group)],
   ['muzik', '🎵 Müzik ve Eğlence', c => /MÜZİK|MUZIK/i.test(c.group)],
   ['yerel_diger', '📍 Yerel ve Diğer', c => /YEREL|DİĞER|DIGER/i.test(c.group)],
-  ['kool_turkiye', '📡 Kool Türkiye', (c,kool) => c.group === '🇹🇷 KOOL TV' || !!(kool && Array.isArray(kool[c.id]) && kool[c.id].length)]
+  ['kool_turkiye', '📡 Kool Türkiye', (c,kool,entries) => c.group === '🇹🇷 KOOL TV' || !!(kool && Array.isArray(kool[c.id]) && kool[c.id].length) || (entries || []).some(s => /kool/i.test(String(s.name || '') + ' ' + String(s.title || '')))]
 ];
 function build({playlist, out, upstream, captured, koolStreams, extraChannels, koolReport}) {
   const channels = parsePlaylist(fs.readFileSync(playlist, 'utf8'));
@@ -135,14 +135,15 @@ function build({playlist, out, upstream, captured, koolStreams, extraChannels, k
       write(out, 'kaynaklar.json', {...result, note: 'Site adresleri; yayın adresi veya oynatılabilirlik kanıtı değildir.'});
     }
   }
+  const entriesById = new Map(channels.map(ch => [ch.id, streams(ch, upstream, captured, koolStreams)]));
   for (const [id, , match] of categories) {
-    const metas = channels.filter(c => match(c,koolStreams)).map(meta);
+    const metas = channels.filter(c => match(c,koolStreams,entriesById.get(c.id))).map(meta);
     write(out, `catalog/tv/${id}.json`, {metas});
     write(out, `catalog/tv/${id}/skip=0.json`, {metas});
   }
   let withSources = 0;
   for (const ch of channels) {
-    const m = meta(ch), entries = streams(ch, upstream, captured, koolStreams);
+    const m = meta(ch), entries = entriesById.get(ch.id);
     if (entries.length) withSources++;
     for (const type of ['tv', 'channel', 'series']) for (const id of new Set([ch.id, encodeURIComponent(ch.id)])) {
       write(out, `meta/${type}/${id}.json`, {meta:m});

@@ -158,3 +158,14 @@ test('old Kool resolver output is not loaded into a new build', () => {
   assert.equal(freshKoolData({generatedAt:'2026-11-30T05:00:00Z'},now),null);
   assert.equal(freshKoolData({generatedAt:'not-a-date'},now),null);
 });
+test('Kool catalog includes channels with existing upstream Kool streams', () => {
+  const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'turkgen-kool-static-'));
+  try {
+    const upstream=path.join(tmp,'upstream'), streamDir=path.join(upstream,'stremio/stream/tv');
+    fs.mkdirSync(streamDir,{recursive:true});
+    fs.writeFileSync(path.join(streamDir,'tv:TRT1.tr.json'),JSON.stringify({streams:[{name:'Kool S1',url:'https://example.org/kool.m3u8'}]}));
+    const out=path.join(tmp,'addon'); build({playlist,out,upstream});
+    const catalog=JSON.parse(fs.readFileSync(path.join(out,'catalog/tv/kool_turkiye.json'),'utf8'));
+    assert.ok(catalog.metas.some(m=>m.id==='tv:TRT1.tr'));
+  } finally {fs.rmSync(tmp,{recursive:true,force:true});}
+});
