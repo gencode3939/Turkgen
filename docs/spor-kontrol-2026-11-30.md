@@ -24,3 +24,27 @@ TJK TV medya playlistindeki segment adlarında eski tarihli görünen sayısal d
 ## Diğer aramalar
 
 Sports TV'nin kanal alan adındaki iki HLS aday isteği HTTP 500; GS TV için bulunan eski CDN adayı ve CBC Sport için bir aday istek ise başarısız oldu. Bu sonuçlar yayınların her yerde bozuk olduğunu kanıtlamaz. Doğrulanmış yeni spor yayını bulunmadığından bu incelemede yeni yayın eklenmedi.
+
+## Tekrar denemesi: Anthology Kool API (21:07–21:10 UTC)
+
+Anthology'nin `kool_engine.js` ve `kool_catalog.js` dosyalarındaki kanal kimlikleri ve `/live/resolve` yolu kullanılarak aşağıdaki örnekler sorgulandı. API'nin `live: true` alanı veya kanal adı tek başına oynatma kanıtı değildir. Kool'un yayın lisansı bu kontrolle doğrulanmadı.
+
+| Kanal / havuz varyantı | API yanıtı | Dönen adrese HLS isteği |
+| --- | --- | --- |
+| beIN Sports 1 H265 / 1 | URL içeren JSON | Playlist yanıtı |
+| beIN Sports 2 UHD / 1 | URL içeren JSON | Playlist yanıtı |
+| beIN Sports 3 UHD / 1 | URL içeren JSON | İstek başarısız |
+| beIN Sports 3 / 7 | URL içeren JSON | Playlist yanıtı; tek segment listelenmiş |
+| beIN Sports 4 UHD / 1 | URL içeren JSON | Playlist yanıtı |
+| beIN Sports 5 FHD / 1 | URL içeren JSON | İstek başarısız |
+| beIN Sports 5 / 6 | URL içeren JSON | Playlist yanıtı |
+| S Sport 1 UHD / 1 | URL içeren JSON | Playlist yanıtı |
+| S Sport 2 UHD / 1 | URL içeren JSON | İstek başarısız |
+| S Sport 2 HD / 7 | URL içeren JSON | Playlist yanıtı; iki segment listelenmiş |
+| Tivibu Spor 1 FHD / 1 | URL içeren JSON | Playlist yanıtı |
+| beIN Sports Haber HD / 1 | URL içeren JSON | Playlist yanıtı |
+| İdman TV HD / 1 | URL içeren JSON | Playlist yanıtı |
+
+beIN 1 ve beIN 2 örneklerinde tekrar API çağrısı farklı, uzun ve anlamı belirsiz yol bileşenlerine sahip adresler üretti. Bunların erişim yetkisi veya süre sınırlaması taşıyıp taşımadığı ve paylaşım izni bilinmiyor; statik GitHub çıktısına yazılmadı. Kool `/live/play` için bu turdaki sayfa okuyucu denemesi başarısız oldu; bunun video oynatıcısındaki davranışı gösterdiği varsayılamaz. API JSON'u doğrudan video playlisti değildir ve statik eklenti, oyuncu isteği sırasında onu kendi başına çözüp yeni URL üretemez.
+
+beIN 1 ve beIN 2 playlistlerinde listelenen örnek video segmentlerini okuma girişimleri HTTP 500 döndürdü; görüntü/kare ve kanal kimliği doğrulanamadı. Bu nedenle bu adaylar eklentiye eklenmedi. Diğer kanallar ve havuzlar bu tabloda yer almadıkları için denenmiş sayılmamalıdır.
