@@ -55,3 +55,10 @@ test('sports dataset has no embedded auth or opaque Kool URLs and only sports ch
   assert.ok(sources.length>0);
   for(const s of sources){const u=new URL(s.url);assert.ok(sports.has(s.channelId));assert.equal(s.check,'unverified-candidate');assert.equal(safeUrl(s.url),true);assert.ok(u.pathname.split('/').every(p=>p.length<=70));assert.notEqual(s.provider.match(/Kool/i)?.[0],'Kool');}
 });
+
+test('retry inconclusive probe once but never upgrade a failure to success',async()=>{
+  const {probeWithRetry}=require('../scripts/probe-streams');const s=source('TRT1.tr','https://example.com/a.m3u8');let calls=0;
+  const eventually=await probeWithRetry(s,async()=>({status:++calls===1?'inconclusive':'decoded-video'}));assert.equal(eventually.status,'decoded-video');assert.equal(eventually.attempts,2);assert.ok(Number.isFinite(Date.parse(eventually.observedAt)));
+  calls=0;const failed=await probeWithRetry(s,async()=>{calls++;return {status:'inconclusive'}});assert.equal(failed.status,'inconclusive');assert.equal(failed.attempts,2);
+  calls=0;const missing=await probeWithRetry(s,async()=>{calls++;return {status:'tool-unavailable'}});assert.equal(missing.attempts,1);
+});

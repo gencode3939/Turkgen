@@ -589,6 +589,14 @@
       "playbackVerified": false,
       "observedOn": "2026-11-30",
       "provenance": "https://www.fenerbahce.org/fbtv"
+    },
+    {
+      "channelId": "FBTV.tr",
+      "url": "https://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8",
+      "check": "hls-playlist-only",
+      "playbackVerified": false,
+      "observedOn": "2026-11-30",
+      "provenance": "Anthology Spor; HTTPS varyantında ana ve medya playlist yanıtı gözlendi"
     }
   ]
 }

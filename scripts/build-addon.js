@@ -64,7 +64,10 @@ function build(channels, sources, out, report) {
       write(temp,`meta/${type}/${filename}.json`,{meta});write(temp,`stream/${type}/${filename}.json`,{streams});
     }
   }
-  write(temp,'manifest.json',{id:'community.turkgen.canlitv',version:'3.0.0',name:'Türkgen TV',description:'Anthology kanal listesi; kaynakları henüz eksik.',resources:['catalog','meta','stream'],types:['tv'],idPrefixes:['tv:'],catalogs:[{type:'tv',id:'turkgen_tv',name:'Türkgen TV',extra:[{name:'skip',isRequired:false}]}]});
+  const icon=process.env.ADDON_ICON_URL || 'https://raw.githubusercontent.com/gencode3939/Turkgen/refs/heads/arena/c0207d86-turkgen/addon/icon.png';
+  if (!safeUrl(icon) || !icon.startsWith('https://')) throw Error('Simge için güvenli HTTPS adresi gerekli');
+  fs.copyFileSync(path.join(ROOT,'assets/turkgen-icon.png'),path.join(temp,'icon.png'));
+  write(temp,'manifest.json',{id:'community.turkgen.canlitv',version:'3.1.0',name:'Türkgen TV',icon,description:'Anthology kanal kataloğuyla canlı TV adayları. Spor dahil S1, S2 kaynak seçenekleri; oynatma ve erişim garanti edilmez.',resources:['catalog','meta','stream'],types:['tv'],idPrefixes:['tv:'],catalogs:[{type:'tv',id:'turkgen_tv',name:'Türkgen TV',extra:[{name:'skip',isRequired:false}]}]});
   for(let n=0;n<metas.length;n+=100)write(temp,`catalog/tv/turkgen_tv/skip=${n}.json`,{metas:metas.slice(n,n+100)});
   write(temp,'catalog/tv/turkgen_tv.json',{metas:metas.slice(0,100)});
   const candidates=[...selected.values()].flat().filter(s=>s.check==='unverified-candidate').length;
