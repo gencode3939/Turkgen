@@ -1,1 +1,120 @@
-# Turkgen
+# Turkgen Canlı TV
+
+Anthology'nin canlı TV kanal listesi ve mevcut yayın kayıtları temel alınarak hazırlanmış,
+Nuvio'nun **Eklentiler / Addons** bölümüne eklenebilen statik katalog + yayın
+eklentisi. Ayrı uygulama, panel, AI anahtarı veya yerel sunucu gerektirmez.
+Film/dizi sağlayıcıları dahil değildir.
+
+## Nuvio kurulumu
+
+Turkgen adresinin kullanılabilmesi için önce bu kodun GitHub Pages üzerinde
+yayımlanması gerekir. `gencode3939/Turkgen` deposu için beklenen adres:
+
+```text
+https://gencode3939.github.io/Turkgen/manifest.json
+```
+
+Bu adres **yayınlama tamamlanana kadar çalışmaz**. Yayınlandıktan sonra Nuvio'da
+**Eklentiler / Addons → Eklenti ekle** bölümüne girin. Bu adres bir Stremio
+uyumlu addon manifestidir; Nuvio'nun ayrı **Pluginler → Depo Ekle** bölümü için
+olan JavaScript plugin manifesti değildir. Canlı kanalları ve yayınlarını aynı
+addon sağlar; ayrıca Anthology eklentisi yüklemek zorunlu değildir.
+
+Yayınlama tamamlanana kadar upstream Anthology'nin mevcut eklentisi kullanılabilir:
+`https://falsisdev.github.io/anthology/stremio/manifest.json`.
+Bu üçüncü taraf adresi Turkgen'e ait değildir.
+
+## Yayınlama ve güncelleme
+
+1. Değişiklikleri deponun varsayılan dalına alın.
+2. GitHub deposunda **Settings → Pages → Build and deployment → Source**
+   seçeneğini **GitHub Actions** yapın.
+3. **Actions → Canlı TV eklentisini yayınla → Run workflow** ile çalıştırın ve
+   `github-pages` dağıtımının başarılı olduğundan emin olun. Ardından yukarıdaki
+   adresi Nuvio'ya ekleyin.
+
+İş akışı ayrıca varsayılan dalda her altı saatte bir çalışır. Her çalışmada
+sadece Anthology'nin güncel `main` deposundaki M3U listesini, statik yayın
+kayıtlarını ve `config.json` dosyasında adı geçen site adreslerini alır.
+Başka site aranmaz ve site sayfaları okunmaz. Depoda bu siteler için yeni adres
+bildirilirse `kaynaklar.json` güncellenir; bu adresler doğrulanmış veya oynanır
+yayın adresleri olarak gösterilmez. Depodaki yayın adayları birleştirilir;
+yinelenen adresler çıkarılır. `kool.ws/live/play/` gibi çözülmemiş yer tutucular
+oynatılabilir adresmiş gibi eklenmez. Adayı olmayan kanallar katalogda kalır.
+
+Dağıtımdan önce, her benzersiz doğrudan `.m3u8` adresine en fazla **bir GET
+isteği** gönderilir. Yönlendirme izlenmez; kontrol, HLS listesi başlangıcındaki
+etiketlerle sınırlıdır, video parçaları indirilmez. Başka sayfa adresini sorgu
+parametresi olarak alan proxy bağlantıları ve `.m3u8` dışı adresler atlanır.
+Sonuçlar `kontrol-raporu.json` dosyasındadır; raporda adres veya token yazılmaz.
+HLS listesi alınması oynatmayı **kanıtlamaz**; hatalar ve yönlendirmeler
+belirsizdir, bu yüzden adresler silinmez. Kontrol bir sonraki çalışmada tekrarlanır.
+
+`data/site-updates.json` iki kaynağın gözlemlenen yeni site adresini içerir.
+Bunlar yayın adresi değildir; yalnız `kaynaklar.json` içinde gösterilir, yayın
+listesine eklenmez. Kayıt yedi gün sonra veya upstream adresi değişirse devreden
+çıkar. Güncel test kapsamı ve kısıtları `docs/kontrol-notlari.md` dosyasındadır.
+
+**Önemli sınırlar:** Yeni siteyi internette bağımsız aramaz; Anthology'nin kendi
+verisini güncellemesine bağlıdır. Yer tutucuları çözmek için site sayfalarını
+incelemez. Bu nedenle tüm kanalların çalışması garanti edilemez. Bağlantılar
+süresi dolmuş olabilir, coğrafi kısıtlamalar veya yetkilendirme isteyebilir.
+GitHub Actions/Pages etkinleştirilmediyse veya iş akışı başarısızsa adres
+güncellenmez. Reklamlar kaldırılmaz, DRM aşılmaz. Yalnızca erişim yetkiniz olan
+yayınları kullanın.
+
+## Geliştirme ve test
+
+Katalog derleme ve birim testleri için Node.js 20 veya üzeri yeterlidir;
+isteğe bağlı tarayıcı aracı için npm paketleri ve Chromium gerekir:
+
+```sh
+node --test test/*.test.js
+node scripts/build-addon.js
+```
+
+İkinci komut kayıtlı Anthology anlık görüntüsünden `build/addon/` klasörünü
+üretir. Güncel upstream kayıtlarıyla üretmek için Anthology deposunu ayrı bir
+dizine indirin; ardından erişim izni olan bir ağdan kontrolü çalıştırabilirsiniz:
+
+```sh
+ANTHOLOGY_DIR=/path/to/anthology node scripts/build-addon.js
+node scripts/check-streams.js
+```
+
+## Reklam engelleyerek isteğe bağlı tarayıcı denemesi
+
+Bu araç, ayrı bir ağ erişimi olan bilgisayarda **tek bir kanalı** dener; tüm
+kanalları otomatik keşfetmez. Yalnız Anthology'deki kaynaklara ait, kullanma
+hakkınız olan sayfaları açın. Çerez veya hesap bilgilerini eklentiye taşımaz.
+
+```sh
+npm ci
+npx playwright install chromium  # Linux'ta ayrıca sistem kütüphaneleri gerekebilir
+mkdir -p build
+curl -fsSL https://raw.githubusercontent.com/easylist/easylist/master/easylist/easylist_general_block.txt -o build/easylist.txt
+npm run capture -- --id tv:TRT1.tr --url 'https://SITE_ADRESI' --filters build/easylist.txt
+node scripts/build-addon.js
+```
+
+`--url` alanına kanalın gerçek kaynak sayfasını yazın. Araç Ghostery ve
+EasyList'in ağ filtreleriyle sayfayı açar; bir video ilerler ve tek bir HLS
+playlist yanıtı görülürse adres `build/captured-streams.json` dosyasına
+kaydedilir. Birden çok aday veya oynatma başarısızlığı durumunda kayıt yapılmaz.
+Tek HLS yanıtı ve ilerleyen video, ikisinin ilişkili olduğunu veya Nuvio'da
+oynayacağını kesin olarak kanıtlamaz. DRM, giriş gereksinimleri, oynatıcı
+etkileşimleri, coğrafi engeller veya token süresi nedeniyle başarısız olabilir.
+Reklam engelleyici tüm reklamları kaldırmaz ve yayın içine gömülü reklamları
+kesmez. Kayıtlı adresin sorgusunda gizli veya kısa ömürlü token bulunabilir;
+`build/` Git'e alınmaz. Derleme bu dosyayı varsa okur; Pages iş akışı ise bu
+**yerel dosyayı görmez** ve otomatik olarak yayınlamaz. Adresleri paylaşmadan
+önce izin ve gizlilik durumunu kontrol edin.
+
+Bu ortamda Chromium gerekli kütüphanelerle başlatıldı ve Ghostery bir yerel
+örnek sayfada sınandı. Ancak yayın sitelerine ağ bağlantısı kapatıldığı için
+tarayıcıyla gerçek oynatma testi gerçekleştirilemedi. Ayrıntılar
+`docs/tarayici-denemesi.md` dosyasındadır.
+
+Kaynak ve lisans notları `vendor/anthology-live/README.md` içindedir. Bu depoda
+upstream'in GPL-3.0 lisans dosyası korunmuştur; upstream `package.json` içindeki
+MIT bildirimi ile arasındaki farklılık ayrıca belirtilmiştir.

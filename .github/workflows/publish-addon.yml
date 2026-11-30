@@ -1,0 +1,57 @@
+name: Canlı TV eklentisini yayınla
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '19 */6 * * *'
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    permissions:
+      contents: read
+      pages: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: falsisdev/anthology
+          ref: main
+          path: .upstream-anthology
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test test/*.test.js
+      - run: node scripts/build-addon.js
+        env:
+          ANTHOLOGY_DIR: .upstream-anthology
+          ADDON_OUT: build/addon
+      - name: Kaynak adreslerini tek istekle kontrol et
+        run: node scripts/check-streams.js
+        env:
+          ADDON_OUT: build/addon
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/addon
+  deploy:
+    permissions:
+      pages: write
+      id-token: write
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
