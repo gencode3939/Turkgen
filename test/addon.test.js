@@ -1,29 +1,13 @@
-const {test} = require('node:test');
-const assert = require('node:assert/strict');
-const {parsePlaylist,mergeNetTv,excludeObservedFailures,safeUrl} = require('../scripts/build-addon');
-const playlist = `#EXTM3U
-#EXTINF:-1 tvg-id="Foo.tr@HD" tvg-logo="https://example.com/logo.png" group-title="News",Foo (720p)
-https://example.com/1.m3u8
-#EXTINF:-1 tvg-id="Foo.tr@SD",Foo (1080p)
-https://example.com/2.m3u8
-#EXTINF:-1 tvg-id="Foo.tr@SD",Foo
-https://example.com/2.m3u8
-#EXTINF:-1 tvg-id="Bar.de@SD",Foreign
-https://example.com/de.m3u8
-#EXTINF:-1 tvg-id="Empty.tr@SD",Empty
-https://example.com/player
-#EXTINF:-1 tvg-id="Bad.tr@SD",Bad
-https://example.com/live.m3u8?token=secret
-`;
-test('only Turkish direct candidates, grouped and deduplicated',()=>{const c=parsePlaylist(playlist);assert.equal(c.length,1);assert.equal(c[0].name,'Foo');assert.deepEqual(c[0].urls,['https://example.com/1.m3u8','https://example.com/2.m3u8']);});
-test('URL credentials and token parameters are rejected',()=>{assert.equal(safeUrl('https://x:pw@example.com/live.m3u8'),false);assert.equal(safeUrl('https://example.com/a?password=xx'),false);assert.equal(safeUrl('file:///tmp/x'),false);});
-test('rejects invalid playlist',()=>assert.throws(()=>parsePlaylist('<html/>')));
-test('an entry without a URL cannot inherit the next entry URL',()=>{let c=parsePlaylist('#EXTM3U\n#EXTINF:-1 tvg-id="A.tr",A\n#EXTINF:-1 tvg-id="B.tr",B\nhttps://example.com/b.m3u8');assert.equal(c.length,1);assert.equal(c[0].id,'B.tr');});
-
-test('NetTV adds unique matching alternatives only',()=>{const c=parsePlaylist(playlist);mergeNetTv(c,`#EXTM3U
-#EXTINF:-1 group-title="ULUSAL",Foo
-https://example.com/3.m3u8
-#EXTINF:-1 group-title="Vavoo Almanya",Foo
-https://example.com/de.m3u8`);assert.equal(c[0].urls.length,3);assert.equal(c[0].providers[2],'NetTV');});
-
-test('temporary exclusion expires and keeps providers aligned',()=>{let c=parsePlaylist(playlist);let x=[{url:'https://example.com/1.m3u8',observedAt:'2026-11-30T00:00:00Z',expiresAt:'2026-12-01T00:00:00Z'}];let a=excludeObservedFailures(c,x,Date.parse('2026-11-30T12:00:00Z'));assert.deepEqual(a[0].urls,['https://example.com/2.m3u8']);assert.deepEqual(a[0].providers,['SeyirTURK']);c=parsePlaylist(playlist);assert.equal(excludeObservedFailures(c,x,Date.parse('2026-12-01T12:00:00Z'))[0].urls.length,2);});
+const {test}=require('node:test');const assert=require('node:assert/strict');
+const {safeUrl,channelMap,assignSources}=require('../scripts/build-addon');
+const channels=[{id:'TRT1.tr',name:'TRT 1'},{id:'ATV.tr',name:'ATV'}];
+const source=(id,url)=>({channelId:id,url,check:'hls-playlist-only'});
+test('accept checked sources only; deduplicate and keep channel IDs',()=>{const m=assignSources(channels,[source('TRT1.tr','https://example.com/a.m3u8'),source('TRT1.tr','https://example.com/a.m3u8'),source('other','https://example.com/b.m3u8'),{channelId:'ATV.tr',url:'https://example.com/c.m3u8'}]);assert.equal(m.size,1);assert.equal(m.get('TRT1.tr').length,1);});
+test('filter by matching decoded-video report',()=>{let a=source('TRT1.tr','https://example.com/a.m3u8'),b=source('ATV.tr','https://example.com/b.m3u8');let m=assignSources(channels,[a,b],[{...a,status:'decoded-video'},{...b,status:'inconclusive'}]);assert.equal(m.size,1);assert.ok(m.has('TRT1.tr'));});
+test('reject credentials, tokens and non HTTP URLs',()=>{for(const u of ['https://u:p@example.com/a.m3u8','https://example.com/a.m3u8?token=x','file:///x'])assert.equal(safeUrl(u),false);});
+test('reject duplicate/unsafe IDs',()=>{assert.throws(()=>channelMap([...channels,channels[0]]));assert.throws(()=>channelMap([{id:'../../foo',name:'foo'}]));});
+test('probe counts decoded frames and does not claim an empty result',async()=>{
+  const fs=require('node:fs'),os=require('node:os'),path=require('node:path');const {probe}=require('../scripts/probe-streams');
+  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'turkgen-test-'));const executable=path.join(dir,'ffmpeg');const old=process.env.PATH;
+  try {process.env.PATH=dir;fs.writeFileSync(executable,'#!/bin/sh\nprintf "frame=1\\n"\n',{mode:0o755});assert.equal((await probe({channelId:'x',url:'https://example.com/a.m3u8'},1000)).status,'decoded-video');fs.writeFileSync(executable,'#!/bin/sh\nexit 0\n',{mode:0o755});assert.equal((await probe({channelId:'x',url:'https://example.com/a.m3u8'},1000)).status,'inconclusive');}finally{process.env.PATH=old;fs.rmSync(dir,{recursive:true,force:true});}
+});

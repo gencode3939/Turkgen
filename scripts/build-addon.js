@@ -1,111 +1,55 @@
 #!/usr/bin/env node
-// SeyirTURK uses iptv-org's Turkish-language playlist. Build a static, partial addon.
 const fs = require('node:fs');
 const path = require('node:path');
-const crypto = require('node:crypto');
-
-function attribute(s, key) {
-  return s.match(new RegExp('(?:^|\\s)' + key + '="([^"]*)"', 'i'))?.[1] || '';
+const ROOT = path.resolve(__dirname,'..');
+function safeUrl(url) {
+  try {const u=new URL(url);return ['http:','https:'].includes(u.protocol) && !!u.hostname && !u.username && !u.password && ![...u.searchParams.keys()].some(k=>/token|password|passwd|secret|authorization|api.?key|^sid$/i.test(k));}
+  catch {return false;}
 }
-function safeUrl(s) {
-  try {
-    const u = new URL(s);
-    return ['https:', 'http:'].includes(u.protocol) && !u.username && !u.password &&
-      ![...u.searchParams.keys()].some(k => /token|password|passwd|auth|secret|api.?key|username/i.test(k));
-  } catch { return false; }
-}
-function parsePlaylist(text) {
-  if (!text.trimStart().startsWith('#EXTM3U')) throw Error('Geçersiz M3U listesi');
-  const channels = new Map();
-  let pending = null;
-  for (const raw of text.split(/\r?\n/)) {
-    const line = raw.trim();
-    if (line.startsWith('#EXTINF:')) {
-      const id = attribute(line, 'tvg-id').replace(/@[^@]*$/, '');
-      const name = line.slice(line.lastIndexOf(',') + 1).trim().replace(/\s*\(\d+p\)/gi, '').replace(/\s*\[Not 24\/7\]/gi, '').trim();
-      pending = /^[a-z0-9_.-]+\.tr$/i.test(id) && name ? {id, name, logo: attribute(line, 'tvg-logo'), group: attribute(line, 'group-title')} : null;
-    } else if (line && !line.startsWith('#')) {
-      if (pending && safeUrl(line) && /\.m3u8(?:\?|$)/i.test(line)) {
-        const key = pending.id.toLowerCase();
-        if (!channels.has(key)) channels.set(key, {...pending, urls: [], providers: []});
-        const ch = channels.get(key);
-        if (!ch.urls.includes(line)) { ch.urls.push(line); ch.providers.push('SeyirTURK'); }
-      }
-      pending = null;
-    }
-  }
-  return [...channels.values()];
-}
-// NetTV's list includes foreign and non-live groups. Only attach exact, unique name
-// matches to channels already identified as Turkish by SeyirTURK's list.
-function mergeNetTv(channels, text) {
-  if (!text.trimStart().startsWith('#EXTM3U')) throw Error('Geçersiz NetTV listesi');
-  const norm = s => s.toLocaleLowerCase('tr-TR').normalize('NFKC').replace(/[^\p{L}\p{N}]/gu, '');
-  const names = new Map();
-  for (const c of channels) { const k = norm(c.name); if (!names.has(k)) names.set(k, []); names.get(k).push(c); }
-  const groups = new Set(['ULUSAL','BELGESEL','HABER','SİNEMA','SPOR','DİNİ','MÜZİK','ÇOCUK']);
-  let pending = null;
-  for (const raw of text.split(/\r?\n/)) {
-    const line = raw.trim();
-    if (line.startsWith('#EXTINF:')) pending = groups.has(attribute(line,'group-title')) ? line.slice(line.lastIndexOf(',')+1).trim() : null;
-    else if (line && !line.startsWith('#')) {
-      const matches = pending && names.get(norm(pending));
-      if (matches?.length === 1 && safeUrl(line) && /\.m3u8(?:\?|$)/i.test(line) && !matches[0].urls.includes(line)) {
-        matches[0].urls.push(line); matches[0].providers.push('NetTV');
-      }
-      pending = null;
-    }
-  }
-}
-function write(root, relative, object) {
-  const file = path.join(root, relative);
-  fs.mkdirSync(path.dirname(file), {recursive:true});
-  fs.writeFileSync(file, JSON.stringify(object));
-}
-function excludeObservedFailures(channels, exclusions, now = Date.now()) {
-  const excluded = new Set((Array.isArray(exclusions) ? exclusions : []).filter(e => {
-    const observed = Date.parse(e.observedAt), expires = Date.parse(e.expiresAt);
-    return safeUrl(e.url) && Number.isFinite(observed) && Number.isFinite(expires) && observed <= now && expires > now && expires - observed <= 24 * 60 * 60 * 1000;
-  }).map(e => e.url));
+function channelMap(channels) {
+  const map = new Map();
   for (const c of channels) {
-    const kept = c.urls.map((url, i) => [url, c.providers[i]]).filter(([url]) => !excluded.has(url));
-    c.urls = kept.map(([url]) => url); c.providers = kept.map(([, provider]) => provider);
+    if (!c || !/^[A-Za-z0-9_.-]+$/.test(c.id) || map.has(c.id) || typeof c.name !== 'string' || !c.name.trim()) throw Error('Kanal ID veya adı geçersiz/tekrarlı');
+    map.set(c.id,c);
   }
-  return channels.filter(c => c.urls.length);
+  return map;
 }
-function build(text, out, netTvText, exclusions = []) {
-  let channels = parsePlaylist(text);
-  if (netTvText) mergeNetTv(channels, netTvText);
-  channels = excludeObservedFailures(channels, exclusions);
-  if (!channels.length) throw Error('Türkiye için uygun yayın adayı yok; çıktı değiştirilmedi.');
-  const target = path.resolve(out);
-  const project = path.resolve(__dirname, '..');
-  if (![path.join(project,'addon'), path.join(project,'build','addon')].includes(target)) throw Error('Güvenli olmayan çıktı yolu');
-  const temp = target + '.tmp';
-  fs.rmSync(temp, {recursive:true, force:true});
-  const metas = [];
-  for (const ch of channels) {
-    const id = 'tv:turkmen_' + crypto.createHash('sha256').update(ch.id.toLowerCase()).digest('hex').slice(0,16);
-    const meta = {id, type:'tv', name:ch.name, description:'SeyirTURK listesi • Yayın adayı', videos:[{id,title:ch.name}]};
-    if (safeUrl(ch.logo)) meta.poster = ch.logo;
+function assignSources(channels, sources, report) {
+  const map=channelMap(channels), streams=new Map();
+  for (const source of sources) {
+    if (!source || !map.has(source.channelId) || source.check !== 'hls-playlist-only' || !safeUrl(source.url) || !/\.m3u8(?:\?|$)/i.test(source.url)) continue;
+    if (report && !report.some(r=>r.channelId === source.channelId && r.url === source.url && r.status === 'decoded-video')) continue;
+    if (!streams.has(source.channelId)) streams.set(source.channelId,[]);
+    const group=streams.get(source.channelId);
+    if (!group.some(s=>s.url===source.url)) group.push(source);
+  }
+  return streams;
+}
+function write(root, relative, obj) {const f=path.join(root,relative);fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,JSON.stringify(obj));}
+function build(channels, sources, out, report) {
+  const selected=assignSources(channels,sources,report);
+  if (!channels.length) throw Error('Kanal listesi boş');
+  if (report && selected.size === 0) throw Error('Video doğrulaması bulunan kaynak yok; önceki çıktı korunuyor.');
+  const dest=path.resolve(out),allowed=[path.join(ROOT,'addon'),path.join(ROOT,'build','addon')];
+  if (!allowed.includes(dest)) throw Error('Güvenli olmayan çıktı yolu');
+  const temp=dest+'.tmp';fs.rmSync(temp,{recursive:true,force:true});
+  const metas=[];let sourceCount=0;
+  for (const c of channels) {
+    const id='tv:'+c.id;
+    const meta={id,type:'tv',name:c.name,description:selected.has(c.id)?'Playlist kontrolü yapıldı; oynatma garanti edilmez.':'Henüz kontrol edilmiş yayın adayı yok.',genres:c.group?[c.group]:[],videos:[{id,title:c.name}]};
+    if(safeUrl(c.logo))meta.poster=c.logo;
     metas.push(meta);
-    const streams = ch.urls.map((url, i) => ({name:'Türkmen TV', title:`S${i+1} • ${ch.providers[i]}`, url, behaviorHints:{isLive:true}}));
-    for (const type of ['tv','channel','series']) for (const filename of new Set([id, encodeURIComponent(id)])) {
-      write(temp, `meta/${type}/${filename}.json`, {meta});
-      write(temp, `stream/${type}/${filename}.json`, {streams});
+    const streams=(selected.get(c.id)||[]).map((s,i)=>({name:'Türkgen TV',title:`S${i+1}`,url:s.url,behaviorHints:{isLive:true}}));sourceCount+=streams.length;
+    for(const type of ['tv','channel','series']) for(const filename of new Set([id,encodeURIComponent(id)])) {
+      write(temp,`meta/${type}/${filename}.json`,{meta});write(temp,`stream/${type}/${filename}.json`,{streams});
     }
   }
-  write(temp,'manifest.json',{id:'community.turkgen.canlitv',version:'2.0.0',name:'Türkmen TV',description:'TürkSinema kaynaklı Türkiye canlı yayın adayları; erişim doğrulanmamıştır.',resources:['catalog','meta','stream'],types:['tv'],idPrefixes:['tv:turkmen_'],catalogs:[{type:'tv',id:'turkmen_tv',name:'Türkmen TV',extra:[{name:'skip',isRequired:false}]}]});
-  for (let skip = 0; skip < metas.length; skip += 100) {
-    write(temp,`catalog/tv/turkmen_tv/skip=${skip}.json`,{metas:metas.slice(skip,skip+100)});
-  }
-  write(temp,'catalog/tv/turkmen_tv.json',{metas:metas.slice(0,100)});
-  write(temp,'kaynak-raporu.json',{generatedAt:new Date().toISOString(),provider:'TürkSinema / SeyirTURK ve NetTV',playlist:'https://iptv-org.github.io/iptv/languages/tur.m3u',channels:channels.length,streams:channels.reduce((n,c)=>n+c.urls.length,0),verifiedPlayback:false,note:'Yayın adresleri adaydır; video oynatma, yetki ve güncel erişim doğrulanmamıştır. Diğer TürkSinema sağlayıcıları henüz aktarılmamıştır.'});
-  fs.rmSync(target,{recursive:true,force:true});
-  fs.renameSync(temp,target);
-  return {channels:channels.length,streams:channels.reduce((n,c)=>n+c.urls.length,0)};
+  write(temp,'manifest.json',{id:'community.turkgen.canlitv',version:'3.0.0',name:'Türkgen TV',description:'Anthology kanal listesi; kaynakları henüz eksik.',resources:['catalog','meta','stream'],types:['tv'],idPrefixes:['tv:'],catalogs:[{type:'tv',id:'turkgen_tv',name:'Türkgen TV',extra:[{name:'skip',isRequired:false}]}]});
+  for(let n=0;n<metas.length;n+=100)write(temp,`catalog/tv/turkgen_tv/skip=${n}.json`,{metas:metas.slice(n,n+100)});
+  write(temp,'catalog/tv/turkgen_tv.json',{metas:metas.slice(0,100)});
+  write(temp,'kontrol-raporu.json',{channels:metas.length,channelsWithSources:selected.size,channelsWithoutSources:metas.length-selected.size,sources:sourceCount,mode:report?'ffmpeg-decoded-video':'manual-playlist-only',note:'Statik anlık görüntü; ağ, konum ve cihazda oynatma garantisi değildir.'});
+  fs.rmSync(dest,{recursive:true,force:true});fs.renameSync(temp,dest);
+  return {channels:metas.length,channelsWithSources:selected.size,sources:sourceCount};
 }
-if (require.main === module) {
-  try {const p=process.env.PLAYLIST || 'build/tur.m3u';const net = process.env.NETTV_PLAYLIST || 'build/nettv.m3u';const r=build(fs.readFileSync(p,'utf8'),process.env.ADDON_OUT || 'build/addon',fs.existsSync(net) ? fs.readFileSync(net,'utf8') : null, JSON.parse(fs.readFileSync(path.join(__dirname,'../data/temporarily-excluded.json'),'utf8'))); console.log(`${r.channels} kanal, ${r.streams} doğrulanmamış yayın adayı`);} catch(e){console.error(e.message);process.exitCode=1;}
-}
-module.exports={attribute,safeUrl,parsePlaylist,mergeNetTv,excludeObservedFailures,build};
+if(require.main===module){try{const channels=JSON.parse(fs.readFileSync(path.join(ROOT,'data/channels.json'),'utf8')).channels;const sources=JSON.parse(fs.readFileSync(path.join(ROOT,'data/playlist-checks.json'),'utf8')).sources;const report=process.env.PROBE_REPORT?JSON.parse(fs.readFileSync(process.env.PROBE_REPORT,'utf8')).results:null;console.log(build(channels,sources,process.env.ADDON_OUT || 'build/addon',report));}catch(e){console.error(e.message);process.exitCode=1;}}
+module.exports={safeUrl,channelMap,assignSources,build};

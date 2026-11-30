@@ -1,10 +1,7 @@
 {
-  "name": "turkmen-tv",
-  "version": "2.0.0",
+  "name": "turkgen-tv",
+  "version": "3.0.0",
   "private": true,
-  "description": "TürkSinema kaynaklarından statik, kısmi canlı TV eklentisi",
-  "scripts": {
-    "test": "node --test test/*.test.js",
-    "build": "node scripts/build-addon.js"
-  }
+  "description": "Anthology kanal listesine göre Türkgen TV statik eklentisi",
+  "scripts": {"test":"node --test test/*.test.js", "build":"node scripts/build-addon.js", "probe":"node scripts/probe-streams.js"}
 }

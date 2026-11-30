@@ -1,4 +1,4 @@
-name: Türkmen TV adaylarını oluştur
+name: Türkgen TV kontrol ve yayın
 on:
   push:
     branches: [main]
@@ -15,6 +15,7 @@ jobs:
       contents: read
       pages: read
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
@@ -23,12 +24,16 @@ jobs:
         with:
           node-version: 22
       - run: npm test
-      - name: SeyirTURK listesini indir
-        run: |
-          mkdir -p build
-          curl --fail --location --retry 3 'https://iptv-org.github.io/iptv/languages/tur.m3u' -o build/tur.m3u
-          curl --fail --location --retry 3 'https://raw.githubusercontent.com/Adnan4161/TvCanli41/refs/heads/main/%40Kargo1975_Saraydorf_de_rectv_%20txt.m3u' -o build/nettv.m3u
-      - run: npm run build
+      - name: Adaylardan video karesi çözmeyi dene
+        run: npm run probe
+      - name: Yalnız çözülenleri kullanarak eklentiyi oluştur
+        run: npm run build
+        env:
+          PROBE_REPORT: build/probe.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: yayin-kontrol-raporu
+          path: build/probe.json
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
