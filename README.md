@@ -21,3 +21,5 @@ Bu dalda workflow elle başlatılmak istendiğinde GitHub workflow API 404 dönd
 Anthology adreslerinden yönlenen Mahsun ve Selçuk sayfaları açıldı; eski Mahsun kanal ID denemesi geçersiz yanıt verdi ve Selçuk'ta doğrudan oynatılabilir adres doğrulanamadı. Taraftarium API yanıt verdi ancak örnek yayın adresleri bu ortamda HTTP 500 döndürdü; oynatıcı da manifest hatası bildirdi ve site Türkiye bölge kısıtı belirtiyor. Alemdar ve Papaz sayfalarına erişim denemeleri HTTP 500 ile sonuçlandı. Bunlar yayınların başka bir ağda kesinlikle çalışmadığını kanıtlamaz; doğrulanmamış adresler eklenmedi.
 
 FB TV için Anthology kanal kimliği korunarak, [Fenerbahçe'nin resmi canlı sayfasında](https://www.fenerbahce.org/fbtv) görülen doğrudan HLS adresi eklendi. Ana ve medya playlistleri yanıt verdi; segment ve görüntü oynatımı doğrulanamadı. Bu nedenle kaynak yalnızca denenebilecek bir adaydır, çalışıyor garantisi değildir.
+
+Spor sağlayıcıları için son kontrolün ayrıntıları: [spor kontrol raporu](docs/spor-kontrol-2026-11-30.md).
