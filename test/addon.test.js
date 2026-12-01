@@ -62,3 +62,17 @@ test('retry inconclusive probe once but never upgrade a failure to success',asyn
   calls=0;const failed=await probeWithRetry(s,async()=>{calls++;return {status:'inconclusive'}});assert.equal(failed.status,'inconclusive');assert.equal(failed.attempts,2);
   calls=0;const missing=await probeWithRetry(s,async()=>{calls++;return {status:'tool-unavailable'}});assert.equal(missing.attempts,1);
 });
+
+test('inconclusive retry enables relaxed extensions only on second attempt',async()=>{
+  const {probeWithRetry}=require('../scripts/probe-streams');const flags=[];
+  const result=await probeWithRetry(source('TRT1.tr','https://example.com/test.m3u8'),async(_,opts)=>{flags.push(opts.relaxedExtensions);return {status:'inconclusive'};});
+  assert.deepEqual(flags,[false,true]);assert.equal(result.status,'inconclusive');
+});
+test('relaxed ffmpeg retry restricts protocols and passes headers',async()=>{
+  const fs=require('node:fs'),os=require('node:os'),path=require('node:path');const {probe}=require('../scripts/probe-streams');
+  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'turkgen-args-'));const old=process.env.PATH;const f=path.join(dir,'ffmpeg'),args=path.join(dir,'args');
+  try{process.env.PATH=dir;fs.writeFileSync(f,`#!/bin/sh\nprintf '%s\\n' "$@" > '${args}'\nprintf 'frame=1\\n'\n`,{mode:0o755});
+    const result=await probe({channelId:'x',url:'https://example.com/a.m3u8',headers:{Referer:'https://example.com/'}},1000,{relaxedExtensions:true});assert.equal(result.status,'decoded-video');
+    const output=fs.readFileSync(args,'utf8');assert.match(output,/-allowed_extensions\nALL/);assert.match(output,/-extension_picky\n0/);assert.match(output,/-protocol_whitelist\nhttp,https,tcp,tls,crypto,data/);assert.match(output,/Referer: https:\/\/example.com\//);
+  }finally{process.env.PATH=old;fs.rmSync(dir,{recursive:true,force:true});}
+});

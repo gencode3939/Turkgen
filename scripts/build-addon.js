@@ -57,7 +57,7 @@ function build(channels, sources, out, report) {
     const streams=options.map((s,i)=>{
       const headers=safeHeaders(s.headers); const behaviorHints={isLive:true};
       if(Object.keys(headers).length) behaviorHints.proxyHeaders={request:headers};
-      const label=s.check==='unverified-candidate' ? ` · ${report?'video testli':'doğrulanmamış aday'}${s.provider?' · '+s.provider:''}` : '';
+      const label=s.check==='unverified-candidate' ? ` · ${report?'video testli':'doğrulanmamış aday'}${s.provider?' · '+s.provider:''}` : (s.provider?` · ${report?'video testli':'playlist yanıtlı'} · ${s.provider}`:'');
       return {name:'Türkgen TV',title:`S${i+1}${label}`,url:s.url,behaviorHints};
     });sourceCount+=streams.length;
     for(const type of ['tv','channel','series']) for(const filename of new Set([id,encodeURIComponent(id)])) {

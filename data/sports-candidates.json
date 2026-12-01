@@ -895,61 +895,6 @@
       }
     },
     {
-      "channelId": "beINSports1.tr",
-      "url": "https://css.d6e3ess4e065k2.help//beyin1/tracks-v1a1/mono.m3u8",
-      "check": "unverified-candidate",
-      "provider": "Taraftarium24 API (2026-11-30)",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-        "Referer": "https://www.taraftarium24-247.top/",
-        "Origin": "https://www.taraftarium24-247.top"
-      }
-    },
-    {
-      "channelId": "beINSports2.tr",
-      "url": "https://css.d6e3ess4e065k2.help//b2/tracks-v1a1/mono.m3u8",
-      "check": "unverified-candidate",
-      "provider": "Taraftarium24 API (2026-11-30)",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-        "Referer": "https://www.taraftarium24-247.top/",
-        "Origin": "https://www.taraftarium24-247.top"
-      }
-    },
-    {
-      "channelId": "beINSports3.tr",
-      "url": "https://css.d6e3ess4e065k2.help//b3/tracks-v1a1/mono.m3u8",
-      "check": "unverified-candidate",
-      "provider": "Taraftarium24 API (2026-11-30)",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-        "Referer": "https://www.taraftarium24-247.top/",
-        "Origin": "https://www.taraftarium24-247.top"
-      }
-    },
-    {
-      "channelId": "beINSports4.tr",
-      "url": "https://css.d6e3ess4e065k2.help//b4/tracks-v1a1/mono.m3u8",
-      "check": "unverified-candidate",
-      "provider": "Taraftarium24 API (2026-11-30)",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-        "Referer": "https://www.taraftarium24-247.top/",
-        "Origin": "https://www.taraftarium24-247.top"
-      }
-    },
-    {
-      "channelId": "beINSports5.tr",
-      "url": "https://css.d6e3ess4e065k2.help//b5/tracks-v1a1/mono.m3u8",
-      "check": "unverified-candidate",
-      "provider": "Taraftarium24 API (2026-11-30)",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-        "Referer": "https://www.taraftarium24-247.top/",
-        "Origin": "https://www.taraftarium24-247.top"
-      }
-    },
-    {
       "channelId": "beINSportsMax1.tr",
       "url": "https://css.d6e3ess4e065k2.help//bm1/tracks-v1a1/mono.m3u8",
       "check": "unverified-candidate",
@@ -963,50 +908,6 @@
     {
       "channelId": "beINSportsMax2.tr",
       "url": "https://css.d6e3ess4e065k2.help//bm2/tracks-v1a1/mono.m3u8",
-      "check": "unverified-candidate",
-      "provider": "Taraftarium24 API (2026-11-30)",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-        "Referer": "https://www.taraftarium24-247.top/",
-        "Origin": "https://www.taraftarium24-247.top"
-      }
-    },
-    {
-      "channelId": "SSport.tr",
-      "url": "https://css.d6e3ess4e065k2.help//ss/tracks-v1a1/mono.m3u8",
-      "check": "unverified-candidate",
-      "provider": "Taraftarium24 API (2026-11-30)",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-        "Referer": "https://www.taraftarium24-247.top/",
-        "Origin": "https://www.taraftarium24-247.top"
-      }
-    },
-    {
-      "channelId": "SSport2.tr",
-      "url": "https://css.d6e3ess4e065k2.help//ss2/tracks-v1a1/mono.m3u8",
-      "check": "unverified-candidate",
-      "provider": "Taraftarium24 API (2026-11-30)",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-        "Referer": "https://www.taraftarium24-247.top/",
-        "Origin": "https://www.taraftarium24-247.top"
-      }
-    },
-    {
-      "channelId": "TRTSpor.tr",
-      "url": "https://css.d6e3ess4e065k2.help//trtspor/tracks-v1a1/mono.m3u8",
-      "check": "unverified-candidate",
-      "provider": "Taraftarium24 API (2026-11-30)",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-        "Referer": "https://www.taraftarium24-247.top/",
-        "Origin": "https://www.taraftarium24-247.top"
-      }
-    },
-    {
-      "channelId": "ASpor.tr",
-      "url": "https://css.d6e3ess4e065k2.help//aspor/tracks-v1a1/mono.m3u8",
       "check": "unverified-candidate",
       "provider": "Taraftarium24 API (2026-11-30)",
       "headers": {
