@@ -93,3 +93,12 @@ test('direct probe report handles duplicate results conservatively',()=>{
   const report={observedAt:'2026-11-30T11:59:00Z',results:[{...s,status:'decoded-video',observedAt:'2026-11-30T11:58:00Z'},{...s,status:'inconclusive',observedAt:'2026-11-30T11:58:00Z'}]};
   const results=loadProbeReport(report,now);assert.equal(results.length,1);assert.equal(results[0].status,'inconclusive');
 });
+
+test('probe diagnostics classify errors without preserving stderr or credentials',async()=>{
+ const {classifyError,probeWithRetry}=require('../scripts/probe-streams');
+ assert.equal(classifyError('TLS error: End of file at secret-url'),'connection-or-io');
+ assert.equal(classifyError('Option extension_picky not found'),'unsupported-option');
+ assert.equal(classifyError('error',true),'timeout');
+ let n=0;const result=await probeWithRetry(source('TRT1.tr','https://example.com/a.m3u8'),async()=>({status:'inconclusive',reason:++n===1?'connection-or-io':'unsupported-option'}));
+ assert.deepEqual(result.attemptDetails,[{status:'inconclusive',reason:'connection-or-io'},{status:'inconclusive',reason:'unsupported-option'}]);
+});
