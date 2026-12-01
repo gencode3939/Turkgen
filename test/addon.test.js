@@ -76,3 +76,20 @@ test('relaxed ffmpeg retry restricts protocols and passes headers',async()=>{
     const output=fs.readFileSync(args,'utf8');assert.match(output,/-allowed_extensions\nALL/);assert.match(output,/-extension_picky\n0/);assert.match(output,/-protocol_whitelist\nhttp,https,tcp,tls,crypto,data/);assert.match(output,/Referer: https:\/\/example.com\//);
   }finally{process.env.PATH=old;fs.rmSync(dir,{recursive:true,force:true});}
 });
+
+test('published build requires fresh report and empty output needs explicit permission',()=>{
+ const {build}=require('../scripts/build-addon'),fs=require('node:fs'),path=require('node:path');const out=path.join(process.cwd(),'build','addon');
+ const src=source('TRT1.tr','https://example.com/a.m3u8');
+ assert.throws(()=>build(channels,[src],out,null),/rapor/);
+ assert.throws(()=>build(channels,[src],out,[]),/önceki çıktı korunuyor/);
+ const summary=build(channels,[src],out,[],{allowEmpty:true});assert.equal(summary.sources,0);
+ const result=JSON.parse(fs.readFileSync(path.join(out,'stream/tv/tv:TRT1.tr.json'),'utf8'));assert.deepEqual(result.streams,[]);
+ build(channels,[src],out,[{...src,status:'decoded-video'}]);
+ const ok=JSON.parse(fs.readFileSync(path.join(out,'stream/tv/tv:TRT1.tr.json'),'utf8'));assert.equal(ok.streams.length,1);assert.match(ok.streams[0].title,/video karesi testli/);
+});
+
+test('direct probe report handles duplicate results conservatively',()=>{
+  const {loadProbeReport}=require('../scripts/build-addon');const now=Date.parse('2026-11-30T12:00:00Z'),s=source('TRT1.tr','https://example.com/a.m3u8');
+  const report={observedAt:'2026-11-30T11:59:00Z',results:[{...s,status:'decoded-video',observedAt:'2026-11-30T11:58:00Z'},{...s,status:'inconclusive',observedAt:'2026-11-30T11:58:00Z'}]};
+  const results=loadProbeReport(report,now);assert.equal(results.length,1);assert.equal(results[0].status,'inconclusive');
+});
