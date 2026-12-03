@@ -1,0 +1,12 @@
+{
+  "name": "turkgen-tv",
+  "version": "3.2.0",
+  "private": true,
+  "description": "Anthology kanal listesine göre Türkgen TV statik eklentisi",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build": "node scripts/build-addon.js",
+    "probe": "node scripts/probe-streams.js",
+    "merge-reports": "node scripts/merge-reports.js"
+  }
+}

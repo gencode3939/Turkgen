@@ -1,0 +1,2334 @@
+{
+  "upstream": "https://github.com/falsisdev/anthology",
+  "commit": "bc4f891fb6ac0b888674cf5660d2026b3bc97ba6",
+  "channels": [
+    {
+      "id": "TRT1.tr",
+      "name": "TRT 1 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trt1.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "ATV.tr",
+      "name": "ATV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/atv.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "KanalD.tr",
+      "name": "Kanal D HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/kanald.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "ShowTV.tr",
+      "name": "Show TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/showtv.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "StarTV.tr",
+      "name": "Star TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/startv.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "NOW.tr",
+      "name": "NOW TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/now.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "TV8.tr",
+      "name": "TV8 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tv8.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "Kanal7.tr",
+      "name": "Kanal 7 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/kanal7.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "BeyazTV.tr",
+      "name": "Beyaz TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beyaztv.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "Teve2.tr",
+      "name": "Teve2 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/teve2.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "A2.tr",
+      "name": "A2 TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/a2.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "TV360.tr",
+      "name": "360 TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tv360.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "TRT2.tr",
+      "name": "TRT 2 Kültür & Sanat HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trt2.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "TRTTurk.tr",
+      "name": "TRT Türk HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtturk.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "Kanal7Avrupa.tr",
+      "name": "Kanal 7 Avrupa",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/kanal7.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "TRTGenc.tr",
+      "name": "TRT Genç HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtgenc.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "EuroD.tr",
+      "name": "Euro D HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/eurod.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "TV4.tr",
+      "name": "TV4 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tv4.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "TYTTurk.tr",
+      "name": "TYT Türk HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tytturk.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "KanalAvrupa.tr",
+      "name": "Kanal Avrupa",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/kanalavrupa.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "TRTWorld.tr",
+      "name": "TRT World HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtworld.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "TRTAvaz.tr",
+      "name": "TRT Avaz HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtavaz.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "TRTKurdi.tr",
+      "name": "TRT Kurdî HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtkurdi.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "TRTArabi.tr",
+      "name": "TRT Arabi HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtarabi.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "DiyanetTV.tr",
+      "name": "Diyanet TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/diyanettv.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "atvavrupa.tr",
+      "name": "ATV Avrupa",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/atvavrupa.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "edessatv.tr",
+      "name": "Edessa TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/edessatv.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "eurostar.tr",
+      "name": "Euro Star",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/eurostar.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "flashtv.tr",
+      "name": "Flash TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/flashtv.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "kozatv.tr",
+      "name": "Koza TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/kozatv.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "showturk.tr",
+      "name": "Show Türk",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/showturk.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "tgrteu.tr",
+      "name": "TGRT EU",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tgrteu.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "trt4k.tr",
+      "name": "TRT 4K",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trt4k.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "tv8int.tr",
+      "name": "TV 8 Int",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tv8int.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "viyanatv.tr",
+      "name": "Viyana TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/viyanatv.png",
+      "group": "🇹🇷 ULUSAL KANALLAR"
+    },
+    {
+      "id": "TRTSpor.tr",
+      "name": "TRT Spor HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtspor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "TRTSporYildiz.tr",
+      "name": "TRT Spor Yıldız HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtsporyildiz.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "ASpor.tr",
+      "name": "A Spor HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/aspor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "HTSpor.tr",
+      "name": "HT Spor HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/htspor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "TV85.tr",
+      "name": "TV8.5 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tv85.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "FBTV.tr",
+      "name": "FB TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/fbtv.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "SportsTV.tr",
+      "name": "Sports TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sportstv.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "CBCSport.tr",
+      "name": "CBC Sport HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/cbcsport.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "IdmanTV.tr",
+      "name": "iDMAN Tv HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/idmantv.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "TJKTV.tr",
+      "name": "TJK TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tjktv.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "NBATV.tr",
+      "name": "NBA TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/nbatv.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "beINSports1.tr",
+      "name": "BeIN Sports 1 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "beINSports2.tr",
+      "name": "BeIN Sports 2 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "beINSports3.tr",
+      "name": "BeIN Sports 3 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "beINSports4.tr",
+      "name": "BeIN Sports 4 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "beINSports5.tr",
+      "name": "BeIN Sports 5 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "beINSportsMax1.tr",
+      "name": "BeIN Sports Max 1 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "beINSportsMax2.tr",
+      "name": "BeIN Sports Max 2 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "SSport.tr",
+      "name": "S Sport HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ssport.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "SSport2.tr",
+      "name": "S Sport 2 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ssport.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "SSportPlus.tr",
+      "name": "S Sport Plus HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ssport.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "TivibuSpor.tr",
+      "name": "Tivibu Spor HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tivibuspor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "TivibuSpor1.tr",
+      "name": "Tivibu Spor 1 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tivibuspor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "TivibuSpor2.tr",
+      "name": "Tivibu Spor 2 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tivibuspor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "TivibuSpor3.tr",
+      "name": "Tivibu Spor 3 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tivibuspor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "TivibuSpor4.tr",
+      "name": "Tivibu Spor 4 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tivibuspor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "SmartSpor1.tr",
+      "name": "Smart Spor 1 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/smartspor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "SmartSpor2.tr",
+      "name": "Smart Spor 2 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/smartspor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "EuroSport1.tr",
+      "name": "Euro Sport 1 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/eurosport.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "EuroSport2.tr",
+      "name": "Euro Sport 2 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/eurosport.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "ExxenTV.tr",
+      "name": "Exxen TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/exxenspor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "ExxenSports1.tr",
+      "name": "Exxen Sports 1 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/exxenspor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "ExxenSports2.tr",
+      "name": "Exxen Sports 2 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/exxenspor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "ExxenSports3.tr",
+      "name": "Exxen Sports 3 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/exxenspor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "ExxenSports4.tr",
+      "name": "Exxen Sports 4 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/exxenspor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "ExxenSports5.tr",
+      "name": "Exxen Sports 5 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/exxenspor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "ExxenSports6.tr",
+      "name": "Exxen Sports 6 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/exxenspor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "ExxenSports7.tr",
+      "name": "Exxen Sports 7 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/exxenspor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "ExxenSports8.tr",
+      "name": "Exxen Sports 8 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/exxenspor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "TabiiSpor.tr",
+      "name": "Tabii Spor HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "TabiiSpor1.tr",
+      "name": "Tabii Spor 1 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "TabiiSpor2.tr",
+      "name": "Tabii Spor 2 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "TabiiSpor3.tr",
+      "name": "Tabii Spor 3 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "TabiiSpor4.tr",
+      "name": "Tabii Spor 4 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "TabiiSpor5.tr",
+      "name": "Tabii Spor 5 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "TabiiSpor6.tr",
+      "name": "Tabii Spor 6 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "TabiiSpor7.tr",
+      "name": "Tabii Spor 7 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "TabiiSpor8.tr",
+      "name": "Tabii Spor 8 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "TayTV.tr",
+      "name": "Tay TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/taytv.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "RealMadridTV.tr",
+      "name": "Real Madrid TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/realmadridtv.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "RedBullTV.tr",
+      "name": "Red Bull TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/redbulltv.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "NHLNetwork.tr",
+      "name": "NHL Network HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/nhl.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "UFCNetwork.tr",
+      "name": "UFC Network HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ufcnetwork.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "SportFishingTV.tr",
+      "name": "Sport Fishing TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sportfishingtv.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "automoto.tr",
+      "name": "Automoto (fr)",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/automoto.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "beinsportshaber.tr",
+      "name": "beIN Sports Haber",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsportshaber.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "galatasaraytv.tr",
+      "name": "Galatasaray TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/galatasaraytv.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "ssportplus1.tr",
+      "name": "S Sport Plus 1",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ssportplus1.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "ssportplus2.tr",
+      "name": "S Sport Plus 2",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ssportplus2.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "ssportplus3.tr",
+      "name": "S Sport Plus 3",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ssportplus3.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "ssportplus4.tr",
+      "name": "S Sport Plus 4",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ssportplus4.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "ssportplus5.tr",
+      "name": "S Sport Plus 5",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ssportplus5.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "ssportplus9.tr",
+      "name": "S Sport Plus 9",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ssportplus9.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "saransport1.tr",
+      "name": "Saran Sport 1",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/saransport1.png",
+      "group": "🇹🇷 SPOR KANALLARI"
+    },
+    {
+      "id": "TRTHaber.tr",
+      "name": "TRT Haber HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trthaber.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "NTV.tr",
+      "name": "NTV Haber HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ntv.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "HaberTurk.tr",
+      "name": "Habertürk TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/haberturk.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "TV100.tr",
+      "name": "TV100 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tv100.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "AHaber.tr",
+      "name": "A Haber HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ahaber.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "HalkTV.tr",
+      "name": "Halk TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/halktv.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "Tele1.tr",
+      "name": "Tele 1 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tele1.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "TGRTHaber.tr",
+      "name": "TGRT Haber HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tgrthaber.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "HaberGlobal.tr",
+      "name": "Haber Global HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/haberglobal.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "Kanal24.tr",
+      "name": "24 TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/24tv.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "BloombergHT.tr",
+      "name": "Bloomberg HT Ekonomi HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/bloomberght.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "TVNET.tr",
+      "name": "TVNET HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tvnet.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "UlkeTV.tr",
+      "name": "Ülke TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ulketv.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "Ekoturk.tr",
+      "name": "Ekotürk Ekonomi HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ekoturk.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "BenguTurk.tr",
+      "name": "Bengü Türk TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/benguturk.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "FlashHaber.tr",
+      "name": "Flash Haber TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/flashhaber.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "LiderHaber.tr",
+      "name": "Lider Haber TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/liderhaber.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "TurkHaber.tr",
+      "name": "Türk Haber TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/turkhaber.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "CNBCe.tr",
+      "name": "CNBC-e HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/cnbce.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "AkitTV.tr",
+      "name": "Akit TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/akittv.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "TBMMTV.tr",
+      "name": "TBMM TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tbmmtv.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "FinansTurk.tr",
+      "name": "Finans Türk",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/finansturk.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "BBCNews.tr",
+      "name": "BBC News HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/bbcnews.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "CBSNews.tr",
+      "name": "CBS News HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/cbsnews.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "FoxNews.tr",
+      "name": "Fox News HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/foxnews.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "France24.tr",
+      "name": "France 24 English HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/france24en.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "ReutersTV.tr",
+      "name": "Reuters TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/reuterstv.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "anews.tr",
+      "name": "A News",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/anews.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "apara.tr",
+      "name": "A Para",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/apara.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "artitv.tr",
+      "name": "Artı TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/artitv.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "cnnturk.tr",
+      "name": "CNN Türk",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/cnnturk.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "dha.tr",
+      "name": "DHA",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/dha.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "ekoltv.tr",
+      "name": "Ekol TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ekoltv.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "krt.tr",
+      "name": "KRT TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/krt.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "medyahaber.tr",
+      "name": "Medya Haber",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/medyahaber.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "sozcutv.tr",
+      "name": "Sözcü TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sozcutv.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "ulusalkanal.tr",
+      "name": "Ulusal Kanal",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ulusalkanal.png",
+      "group": "🇹🇷 HABER KANALLARI"
+    },
+    {
+      "id": "Cine1.tr",
+      "name": "Cine 1 HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/cine1.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "FX.tr",
+      "name": "FX HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/fx.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "TRTNostalji.tr",
+      "name": "TRT Nostalji HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtnostalji.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "animation1.tr",
+      "name": "Animation 1",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/animation1.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "arenaboxaction.tr",
+      "name": "Arena Box Action",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/arenaboxaction.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "beinboxoffice1.tr",
+      "name": "beIN Box Office 1",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinboxoffice1.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "beinboxoffice3.tr",
+      "name": "beIN Box Office 3",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinboxoffice3.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "beinmoviesaction.tr",
+      "name": "beIN Movies Action",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinmoviesaction.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "beinmoviesaction2.tr",
+      "name": "beIN Movies Action 2",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinmoviesaction2.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "beinmoviesfamily.tr",
+      "name": "beIN Movies Family",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinmoviesfamily.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "beinmoviespremiere.tr",
+      "name": "beIN Movies Premiere",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinmoviespremiere.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "beinmoviespremiere2.tr",
+      "name": "beIN Movies Premiere 2",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinmoviespremiere2.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "beinmoviesstars.tr",
+      "name": "beIN Movies Stars",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinmoviesstars.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "beinmoviesturk.tr",
+      "name": "beIN Movies Türk",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinmoviesturk.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "beinseries2.tr",
+      "name": "beIN Series 2",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinseries2.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "beinseries3.tr",
+      "name": "beIN Series 3",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinseries3.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "beinseries4.tr",
+      "name": "beIN Series 4",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinseries4.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "beinseriescomedy.tr",
+      "name": "beIN Series Comedy",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinseriescomedy.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "beinseriesdrama.tr",
+      "name": "beIN Series Drama",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinseriesdrama.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "beinseriesscifi.tr",
+      "name": "beIN Series Sci-fi",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinseriesscifi.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "beinseriesvice.tr",
+      "name": "beIN Series Vice",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinseriesvice.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "cinemaximum1.tr",
+      "name": "Cinemaximum 1",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/cinemaximum1.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "cinemaximum4.tr",
+      "name": "Cinemaximum 4",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/cinemaximum4.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "cinemaximum7.tr",
+      "name": "Cinemaximum 7",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/cinemaximum7.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "cinemaximum9.tr",
+      "name": "Cinemaximum 9",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/cinemaximum9.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "cinemaximumbilimkurgu.tr",
+      "name": "Cinemaximum Bilimkurgu",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/cinemaximumbilimkurgu.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "cinemaximumbollywood.tr",
+      "name": "Cinemaximum Bollywood",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/cinemaximumbollywood.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "digimax.tr",
+      "name": "Digi Max",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/digimax.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "dizismartpremium.tr",
+      "name": "Dizi Smart Premium",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/dizismartpremium.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "dizismartmax.tr",
+      "name": "Dizismart Max",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/dizismartmax.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "dreamboxaction.tr",
+      "name": "Dream Box Action",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/dreamboxaction.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "enoaksiyon1.tr",
+      "name": "Eno Aksiyon 1",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/enoaksiyon1.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "enovizyon11.tr",
+      "name": "Eno Vizyon 11",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/enovizyon11.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "enovizyon14.tr",
+      "name": "Eno Vizyon 14",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/enovizyon14.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "enovizyon15.tr",
+      "name": "Eno Vizyon 15",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/enovizyon15.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "enovizyon5.tr",
+      "name": "Eno Vizyon 5",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/enovizyon5.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "enowestern.tr",
+      "name": "Eno Western",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/enowestern.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "epicdrama.tr",
+      "name": "Epic Drama",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/epicdrama.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "filmbox.tr",
+      "name": "FilmBox",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/filmbox.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "filmboxaksiyon.tr",
+      "name": "FilmBox Aksiyon",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/filmboxaksiyon.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "filmboxkadirinanir.tr",
+      "name": "FilmBox Kadir İnanır",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/filmboxkadirinanir.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "fixcinemaaction.tr",
+      "name": "Fix Cinema Action",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/fixcinemaaction.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "fixcinemabilmkurgu.tr",
+      "name": "Fix Cinema Bilimkurgu",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/fixcinemabilmkurgu.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "fixcinemacomedy.tr",
+      "name": "Fix Cinema Comedy",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/fixcinemacomedy.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "fixcinemadram.tr",
+      "name": "Fix Cinema Dram",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/fixcinemadram.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "fixcinemafantastic.tr",
+      "name": "Fix Cinema Fantastic",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/fixcinemafantastic.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "fixcinemakorku.tr",
+      "name": "Fix Cinema Korku",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/fixcinemakorku.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "fixcinemamacera.tr",
+      "name": "Fix Cinema Macera",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/fixcinemamacera.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "fixcinemanetflix.tr",
+      "name": "Fix Cinema Netflix",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/fixcinemanetflix.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "fixcinemayerli.tr",
+      "name": "Fix Cinema Yerli",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/fixcinemayerli.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "fixcinemayesilcam.tr",
+      "name": "Fix Cinema Yeşilçam",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/fixcinemayesilcam.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "foxcrime.tr",
+      "name": "FOX Crime",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/foxcrime.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "globalboxaction.tr",
+      "name": "Global Box Action",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/globalboxaction.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "globalboxcomedy.tr",
+      "name": "Global Box Comedy",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/globalboxcomedy.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "globalboxdram.tr",
+      "name": "Global Box Dram",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/globalboxdram.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "globalboxfantastic.tr",
+      "name": "Global Box Fantastic",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/globalboxfantastic.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "globalboxkemalsunal.tr",
+      "name": "Global Box Kemal Sunal",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/globalboxkemalsunal.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "globalboxkorku.tr",
+      "name": "Global Box Korku",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/globalboxkorku.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "globalboxvizyon.tr",
+      "name": "Global Box Vizyon",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/globalboxvizyon.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "globalboxyerli.tr",
+      "name": "Global Box Yerli",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/globalboxyerli.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "globalboxyesilcam.tr",
+      "name": "Global Box Yeşilçam",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/globalboxyesilcam.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "horror1.tr",
+      "name": "Horror 1",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/horror1.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "horror2.tr",
+      "name": "Horror 2",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/horror2.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "kingboxaction.tr",
+      "name": "Kingbox Action",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/kingboxaction.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "max.tr",
+      "name": "Max",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/max.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "max007.tr",
+      "name": "Max 007",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/max007.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "maxanimasyon1.tr",
+      "name": "Max Animasyon 1",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/maxanimasyon1.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "maxorjinal.tr",
+      "name": "Max Orijinal",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/maxorjinal.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "maxpremier.tr",
+      "name": "Max Premier",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/maxpremier.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "maxstarwars.tr",
+      "name": "Max Star Wars",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/maxstarwars.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "maxturk.tr",
+      "name": "Max Türk",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/maxturk.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "maxvizyon.tr",
+      "name": "Max Vizyon",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/maxvizyon.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "maxvizyon4.tr",
+      "name": "Max Vizyon 4",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/maxvizyon4.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "moviesmartaction.tr",
+      "name": "Movie Smart Action",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/moviesmartaction.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "moviesmartclassic.tr",
+      "name": "Movie Smart Classic",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/moviesmartclassic.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "moviesmartpremium.tr",
+      "name": "Movie Smart Premium",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/moviesmartpremium.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "moviesmartpremium2.tr",
+      "name": "Movie Smart Premium 2",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/moviesmartpremium2.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "moviesmartturk.tr",
+      "name": "Movie Smart Türk",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/moviesmartturk.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "moviesmartfest.tr",
+      "name": "MovieSmart Fest",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/moviesmartfest.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "xnostaljitrkeklasik.tr",
+      "name": "Nostalji Türkçe Klasik",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/xnostaljitrkeklasik.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "proturkaction.tr",
+      "name": "Proturk Action",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/proturkaction.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "proturkbilimkurgu.tr",
+      "name": "Proturk Bilim Kurgu",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/proturkbilimkurgu.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "proturkfantastic.tr",
+      "name": "Proturk Fantastic",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/proturkfantastic.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "proturkgerilim.tr",
+      "name": "Proturk Gerilim",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/proturkgerilim.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "proturkkemalsunal.tr",
+      "name": "Proturk Kemal Sunal",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/proturkkemalsunal.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "proturkkorku.tr",
+      "name": "Proturk Korku",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/proturkkorku.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "proturkloca1.tr",
+      "name": "Proturk Loca 1",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/proturkloca1.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "proturkloca2.tr",
+      "name": "Proturk Loca 2",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/proturkloca2.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "proturkmacera.tr",
+      "name": "Proturk Macera",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/proturkmacera.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "proturkorjinal.tr",
+      "name": "Proturk Orijinal",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/proturkorjinal.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "proturkvizyon.tr",
+      "name": "Proturk Vizyon",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/proturkvizyon.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "salon1.tr",
+      "name": "Salon 1",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/salon1.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "sinema1001.tr",
+      "name": "Sinema 1001",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sinema1001.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "sinema1002.tr",
+      "name": "Sinema 1002",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sinema1002.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "sinemaaile.tr",
+      "name": "Sinema Aile",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sinemaaile.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "sinemaaile2.tr",
+      "name": "Sinema Aile 2",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sinemaaile.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "sinemaaksiyon1.tr",
+      "name": "Sinema Aksiyon 1",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sinemaaksiyon.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "sinemaaksiyon2.tr",
+      "name": "Sinema Aksiyon 2",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sinemaaksiyon.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "sinemakomedi.tr",
+      "name": "Sinema Komedi",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sinemakomedi.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "sinematv.tr",
+      "name": "Sinema TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sinematv.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "sinematv2.tr",
+      "name": "Sinema TV 2",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sinematv.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "sinematvaksiyon.tr",
+      "name": "Sinema TV Aksiyon",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sinematvaksiyon.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "sinemayerli1.tr",
+      "name": "Sinema Yerli 1",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sinemayerli1.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "sinemayerli2.tr",
+      "name": "Sinema Yerli 2",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sinemayerli2.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "sinemaxcomedi.tr",
+      "name": "Sinemax Komedi",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sinemaxcomedi.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "sinevizyon5.tr",
+      "name": "Sinevizyon 5",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sinevizyon5.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "sinevizyonturk5.tr",
+      "name": "Sinevizyon Türk 5",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sinevizyonturk5.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "sinevizyonturk7.tr",
+      "name": "Sinevizyon Türk 7",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sinevizyonturk7.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "yesilcam.tr",
+      "name": "Yeşilçam",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/yesilcam.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "yesilcam1.tr",
+      "name": "Yeşilçam 1",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/yesilcam1.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "yesilcam2.tr",
+      "name": "Yeşilçam 2",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/yesilcam2.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "yesilcam3.tr",
+      "name": "Yeşilçam 3",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/yesilcam3.png",
+      "group": "🇹🇷 SİNEMA KANALLARI"
+    },
+    {
+      "id": "TLC.tr",
+      "name": "TLC HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tlc.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "DMAX.tr",
+      "name": "DMAX HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/dmax.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "TRTBelgesel.tr",
+      "name": "TRT Belgesel HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtbelgesel.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "TRTCocuk.tr",
+      "name": "TRT Çocuk HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtcocuk.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "MinikaCocuk.tr",
+      "name": "Minika Çocuk HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/minikacocuk.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "MinikaGo.tr",
+      "name": "Minika GO HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/minikago.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "TRTEBAIlkokul.tr",
+      "name": "TRT EBA İlkokul HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtebailkokul.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "TRTEBAOrtaokul.tr",
+      "name": "TRT EBA Ortaokul HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtebaortaokul.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "TRTEBALise.tr",
+      "name": "TRT EBA Lise HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtebalise.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "TRTDiyanetCocuk.tr",
+      "name": "TRT Diyanet Çocuk HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtdiyanetcocuk.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "CiftciTV.tr",
+      "name": "Çiftçi TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ciftcitv.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "TravelXP.tr",
+      "name": "Travelxp HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/travelxp.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "24kitchen.tr",
+      "name": "24 Kitchen",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/24kitchen.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "animalplanet.tr",
+      "name": "Animal Planet",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/animalplanet.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "animaux.tr",
+      "name": "Animaux",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/animaux.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "babytv.tr",
+      "name": "Baby TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/babytv.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "bbcearth.tr",
+      "name": "BBC Earth",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/bbcearth.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "bbcearthpremiere.tr",
+      "name": "BBC Earth Premiere",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/bbcearthpremiere.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "beingurme.tr",
+      "name": "beIN Gurme",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beingurme.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "beiniz.tr",
+      "name": "beIN İz TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beiniz.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "boomerang.tr",
+      "name": "Boomerang",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/boomerang.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "cartoonnetwork.tr",
+      "name": "Cartoon Network",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/cartoonnetwork.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "cocuk1.tr",
+      "name": "Çocuk 1",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/cocuk1.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "cocuk2.tr",
+      "name": "Çocuk 2",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/cocuk2.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "cocuk3.tr",
+      "name": "Çocuk 3",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/cocuk3.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "davinci.tr",
+      "name": "Da Vinci",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/davinci.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "davincikids.tr",
+      "name": "Da Vinci Kids",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/davincikids.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "discoverychannel.tr",
+      "name": "Discovery Channel",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/discoverychannel.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "discoveryid.tr",
+      "name": "Discovery ID",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/discoveryid.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "discoveryscience.tr",
+      "name": "Discovery Science",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/discoveryscience.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "discoveryworld.tr",
+      "name": "Discovery World",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/discoveryworld.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "disneychannel.tr",
+      "name": "Disney Channel",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/disneychannel.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "disneyjr.tr",
+      "name": "Disney Jr.",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/disneyjr.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "egeilegaga.tr",
+      "name": "Ege İle Gaga",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/egeilegaga.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "historychannel.tr",
+      "name": "History Channel",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/historychannel.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "iztv.tr",
+      "name": "İZ TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/iztv.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "lovenature.tr",
+      "name": "Love Nature",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/lovenature.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "nationalgeographic.tr",
+      "name": "Nat Geo",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/nationalgeographic.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "natgeowild.tr",
+      "name": "Nat Geo Wild",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/natgeowild.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "nickjr.tr",
+      "name": "Nick Junior",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/nickjr.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "nickelodeon.tr",
+      "name": "Nickelodeon",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/nickelodeon.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "niloyatv.tr",
+      "name": "Niloya TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/niloyatv.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "patronbebek.tr",
+      "name": "Patron Bebek",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/patronbebek.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "pepetv.tr",
+      "name": "Pepee TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/pepetv.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "pijamamaskelilertv.tr",
+      "name": "Pijama Maskeliler TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/pijamamaskelilertv.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "pisitv.tr",
+      "name": "Pisi TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/pisitv.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "satrantv.tr",
+      "name": "Satranç TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/satrantv.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "sevimlidostlar.tr",
+      "name": "Sevimli Dostlar",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sevimlidostlar.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "smartcocuk.tr",
+      "name": "Smart Çocuk",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/smartcocuk.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "sngerbob.tr",
+      "name": "Sünger Bob",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sngerbob.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "sirinlertv.tr",
+      "name": "Şirinler TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sirinlertv.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "tarihtv.tr",
+      "name": "Tarih TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tarihtv.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "tgrtbelgesel.tr",
+      "name": "TGRT Belgesel",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tgrtbelgesel.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "tomjerry.tr",
+      "name": "Tom & Jerry",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tomjerry.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "trteba.tr",
+      "name": "TRT EBA",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trteba.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "viasatexplore.tr",
+      "name": "Viasat Explore",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/viasatexplore.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "viasathistory.tr",
+      "name": "Viasat History",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/viasathistory.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "yabantv.tr",
+      "name": "Yaban TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/yabantv.png",
+      "group": "🇹🇷 BELGESEL & ÇOCUK"
+    },
+    {
+      "id": "KralPopTV.tr",
+      "name": "Kral Pop TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/kralpop.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "PowerTurkTV.tr",
+      "name": "PowerTürk TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/powerturk.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "PowerTV.tr",
+      "name": "Power TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/powertv.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "Number1TV.tr",
+      "name": "Number 1 TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/number1.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "TRTMuzik.tr",
+      "name": "TRT Müzik HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtmuzik.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "PowerDance.tr",
+      "name": "Power Dance HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/powerdance.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "PowerLove.tr",
+      "name": "Power Love HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/powerlove.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "DreamTurk.tr",
+      "name": "Dream Türk HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/dreamturk.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "TMBTV.tr",
+      "name": "TMB TV HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tmbtv.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "ShowMax.tr",
+      "name": "Show Max",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/showmax.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "PowerturkTaptaze.tr",
+      "name": "Powertürk Taptaze HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/powerturk.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "PowerturkSlow.tr",
+      "name": "Powertürk Slow HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/powerturk.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "PowerturkAkustik.tr",
+      "name": "Powertürk Akustik HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/powerturk.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "Number1Ask.tr",
+      "name": "Number 1 Aşk HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/number1.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "Number1Turk.tr",
+      "name": "Number 1 Türk HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/number1.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "Number1Dance.tr",
+      "name": "Number 1 Dance HD",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/number1.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "ferdiozbegen.tr",
+      "name": "Ferdi Özbeğen",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ferdiozbegen.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "ferditayfur.tr",
+      "name": "Ferdi Tayfur",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ferditayfur.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "meltemtv.tr",
+      "name": "Meltem TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/meltemtv.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "mtvlive.tr",
+      "name": "MTV Live",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/mtvlive.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "number1damar.tr",
+      "name": "Number 1 Damar",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/number1damar.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "palstationyabancimzik.tr",
+      "name": "Pal Station Yabanci Müzik",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/palstationyabancimzik.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "redboxturkcepop.tr",
+      "name": "Redbox Türkçe Pop",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/redboxturkcepop.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "seldabagcan.tr",
+      "name": "Selda Bağcan",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/seldabagcan.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "sezenaksu.tr",
+      "name": "Sezen Aksu",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sezenaksu.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "tatlisestv.tr",
+      "name": "Tatlıses TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tatlisestv.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "turkrock.tr",
+      "name": "Türk Rock",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/turkrock.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "yildiztilbe.tr",
+      "name": "Yıldız Tilbe",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/yildiztilbe.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "zerrinozer.tr",
+      "name": "Zerrin Özer",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/zerrinozer.png",
+      "group": "🇹🇷 MÜZİK & EĞLENCE"
+    },
+    {
+      "id": "adiyamanmercantv.tr",
+      "name": "Adıyaman Mercan TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/adiyamanmercantv.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "afyonturk.tr",
+      "name": "Afyon Türk",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/afyonturk.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "aksaraykanal68.tr",
+      "name": "Aksaray Kanal 68",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/aksaraykanal68.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "anadoludernek.tr",
+      "name": "Anadolu Dernek",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/anadoludernek.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "astvbursa.tr",
+      "name": "As TV Bursa",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/astvbursa.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "elazigkanal23.tr",
+      "name": "Elazığ Kanal 23",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/elazigkanal23.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "elazigkanalfirat.tr",
+      "name": "Elazığ Kanal Firat",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/elazigkanalfirat.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "erzurumwebtv.tr",
+      "name": "Erzurum Web TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/erzurumwebtv.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "estv.tr",
+      "name": "Es TV Eskişehir",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/estv.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "etvkayseri.tr",
+      "name": "ETV Kayseri",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/etvkayseri.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "gaziantepolaytv.tr",
+      "name": "Gaziantep Olay TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/gaziantepolaytv.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "gurbet24tv.tr",
+      "name": "Gurbet24 TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/gurbet24tv.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "hrt.tr",
+      "name": "HRT",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/hrt.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "hunattv.tr",
+      "name": "Hunat TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/hunattv.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "kadirga.tr",
+      "name": "Kadırga",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/kadirga.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "aksutvkmaras.tr",
+      "name": "Kahramanmaraş Aksu TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/aksutvkmaras.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "kanal12.tr",
+      "name": "Kanal 12",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/kanal12.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "kanal26.tr",
+      "name": "Kanal 26",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/kanal26.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "kanal3.tr",
+      "name": "Kanal 3",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/kanal3.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "kanal58.tr",
+      "name": "Kanal 58",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/kanal58.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "kanalurfa.tr",
+      "name": "Kanal Urfa",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/kanalurfa.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "kayserikaytv.tr",
+      "name": "Kayseri Kay TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/kayserikaytv.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "kibrisgenctv.tr",
+      "name": "Kıbrıs Genç TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/kibrisgenctv.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "kibriskanalt.tr",
+      "name": "Kıbrıs Kanal T",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/kibriskanalt.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "kibristv.tr",
+      "name": "Kıbrıs TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/kibristv.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "koytv.tr",
+      "name": "Köy TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/koytv.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "mavikaradeniz.tr",
+      "name": "Mavi Karadeniz",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/mavikaradeniz.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "mercantv.tr",
+      "name": "Mercan TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/mercantv.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "mersineltv.tr",
+      "name": "Mersin El TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/mersineltv.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "mgctv.tr",
+      "name": "MGC TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/mgctv.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "olayturk.tr",
+      "name": "Olay Türk",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/olayturk.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "pamukkale.tr",
+      "name": "Pamukkale",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/pamukkale.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "rumelitv.tr",
+      "name": "Rumeli TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/rumelitv.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "sunrtv.tr",
+      "name": "Sun TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sunrtv.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "tempotv.tr",
+      "name": "Tempo TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tempotv.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "tontv.tr",
+      "name": "Ton TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tontv.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "tuncelidersim62tv.tr",
+      "name": "Tunceli Dersim 62 TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tuncelidersim62tv.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "tvden.tr",
+      "name": "TV Den",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tvden.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "vatantv.tr",
+      "name": "Vatan TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/vatantv.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "vizyon58.tr",
+      "name": "Vizyon 58 (Sivas)",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/vizyon58.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "vuslattv.tr",
+      "name": "Vuslat TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/vuslattv.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "yenikocaelitv.tr",
+      "name": "Yeni Kocaeli TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/yenikocaelitv.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "zonguldakkanalz.tr",
+      "name": "Zonguldak Kanal Z",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/zonguldakkanalz.png",
+      "group": "🇹🇷 YEREL KANALLAR"
+    },
+    {
+      "id": "dosttv.tr",
+      "name": "Dost TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/dosttv.png",
+      "group": "🇹🇷 DİĞER KANALLAR"
+    },
+    {
+      "id": "ilketv.tr",
+      "name": "İlke TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ilketv.png",
+      "group": "🇹🇷 DİĞER KANALLAR"
+    },
+    {
+      "id": "kudustv.tr",
+      "name": "Kudüs TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/kudustv.png",
+      "group": "🇹🇷 DİĞER KANALLAR"
+    },
+    {
+      "id": "lalegultv.tr",
+      "name": "Lalegül TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/lalegultv.png",
+      "group": "🇹🇷 DİĞER KANALLAR"
+    },
+    {
+      "id": "on4tv.tr",
+      "name": "On 4 TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/on4tv.png",
+      "group": "🇹🇷 DİĞER KANALLAR"
+    },
+    {
+      "id": "rehbertv.tr",
+      "name": "Rehber TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/rehbertv.png",
+      "group": "🇹🇷 DİĞER KANALLAR"
+    },
+    {
+      "id": "sat7turk.tr",
+      "name": "Sat7 Türk",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sat7turk.png",
+      "group": "🇹🇷 DİĞER KANALLAR"
+    },
+    {
+      "id": "semerkandtv.tr",
+      "name": "Semerkand TV",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/semerkandtv.png",
+      "group": "🇹🇷 DİĞER KANALLAR"
+    },
+    {
+      "id": "tv1.tr",
+      "name": "TV 1",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tv1.png",
+      "group": "🇹🇷 DİĞER KANALLAR"
+    },
+    {
+      "id": "tv5.tr",
+      "name": "TV 5",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tv5.png",
+      "group": "🇹🇷 DİĞER KANALLAR"
+    }
+  ]
+}

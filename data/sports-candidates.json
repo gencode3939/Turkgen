@@ -1,0 +1,920 @@
+{
+  "notes": "Anthology spor adayları; oynatma ve erişim doğrulanmadı; dinamik/kimlik bilgisi içerebilen adresler dışlandı.",
+  "upstreamCommit": "bc4f891fb6ac0b888674cf5660d2026b3bc97ba6",
+  "sources": [
+    {
+      "channelId": "TRTSpor.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/trtspor/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "TRTSpor.tr",
+      "url": "https://css.d6e3ess6e065r5.help//trtspor/tracks-v1a1/mono.m3u8",
+      "check": "unverified-candidate",
+      "provider": "Taraftarium24",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://taraftarium24-246.top/",
+        "Origin": "https://taraftarium24-246.top/"
+      }
+    },
+    {
+      "channelId": "TRTSpor.tr",
+      "url": "https://tv-trtspor1.medya.trt.com.tr/master.m3u8",
+      "check": "unverified-candidate",
+      "provider": "Anthology Spor · Resmi",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "*/*"
+      }
+    },
+    {
+      "channelId": "TRTSporYildiz.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/trtspor2/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "TRTSporYildiz.tr",
+      "url": "https://tv-trtspor2.medya.trt.com.tr/master_720.m3u8",
+      "check": "unverified-candidate",
+      "provider": "Anthology Spor · Resmi",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "*/*"
+      }
+    },
+    {
+      "channelId": "ASpor.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/aspor/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "ASpor.tr",
+      "url": "https://css.d6e3ess6e065r5.help//aspor/tracks-v1a1/mono.m3u8",
+      "check": "unverified-candidate",
+      "provider": "Taraftarium24",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://taraftarium24-246.top/",
+        "Origin": "https://taraftarium24-246.top/"
+      }
+    },
+    {
+      "channelId": "ASpor.tr",
+      "url": "https://trkvz-live.ercdn.net/asportv/asportv.m3u8",
+      "check": "unverified-candidate",
+      "provider": "Anthology Spor · Resmi",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "*/*"
+      }
+    },
+    {
+      "channelId": "FBTV.tr",
+      "url": "http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8",
+      "check": "unverified-candidate",
+      "provider": "Anthology Spor",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "*/*"
+      }
+    },
+    {
+      "channelId": "SportsTV.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivesptstv.m3u8",
+      "check": "unverified-candidate",
+      "provider": "Anthology Spor",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "*/*"
+      }
+    },
+    {
+      "channelId": "CBCSport.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivecbcs.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "IdmanTV.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamliveidm.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "TJKTV.tr",
+      "url": "http://tjktv.ercdn.net/tjktv.m3u8",
+      "check": "unverified-candidate",
+      "provider": "Anthology Spor · Resmi",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "*/*"
+      }
+    },
+    {
+      "channelId": "beINSports1.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivebs1.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "beINSports1.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/bein1/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "beINSports1.tr",
+      "url": "https://css.d6e3ess6e065r5.help//beyin1/tracks-v1a1/mono.m3u8",
+      "check": "unverified-candidate",
+      "provider": "Taraftarium24",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://taraftarium24-246.top/",
+        "Origin": "https://taraftarium24-246.top/"
+      }
+    },
+    {
+      "channelId": "beINSports2.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivebs2.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "beINSports2.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/bein2/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "beINSports2.tr",
+      "url": "https://css.d6e3ess6e065r5.help//b2/tracks-v1a1/mono.m3u8",
+      "check": "unverified-candidate",
+      "provider": "Taraftarium24",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://taraftarium24-246.top/",
+        "Origin": "https://taraftarium24-246.top/"
+      }
+    },
+    {
+      "channelId": "beINSports3.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivebs3.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "beINSports3.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/bein3/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "beINSports3.tr",
+      "url": "https://css.d6e3ess6e065r5.help//b3/tracks-v1a1/mono.m3u8",
+      "check": "unverified-candidate",
+      "provider": "Taraftarium24",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://taraftarium24-246.top/",
+        "Origin": "https://taraftarium24-246.top/"
+      }
+    },
+    {
+      "channelId": "beINSports4.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivebs4.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "beINSports4.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/bein4/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "beINSports4.tr",
+      "url": "https://css.d6e3ess6e065r5.help//b4/tracks-v1a1/mono.m3u8",
+      "check": "unverified-candidate",
+      "provider": "Taraftarium24",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://taraftarium24-246.top/",
+        "Origin": "https://taraftarium24-246.top/"
+      }
+    },
+    {
+      "channelId": "beINSports5.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivebs5.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "beINSports5.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/bein5/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "beINSports5.tr",
+      "url": "https://css.d6e3ess6e065r5.help//b5/tracks-v1a1/mono.m3u8",
+      "check": "unverified-candidate",
+      "provider": "Taraftarium24",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://taraftarium24-246.top/",
+        "Origin": "https://taraftarium24-246.top/"
+      }
+    },
+    {
+      "channelId": "beINSportsMax1.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivebsm1.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "beINSportsMax1.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/beinmax1/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "beINSportsMax1.tr",
+      "url": "https://css.d6e3ess6e065r5.help//bm1/tracks-v1a1/mono.m3u8",
+      "check": "unverified-candidate",
+      "provider": "Taraftarium24",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://taraftarium24-246.top/",
+        "Origin": "https://taraftarium24-246.top/"
+      }
+    },
+    {
+      "channelId": "beINSportsMax2.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivebsm2.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "beINSportsMax2.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/beinmax2/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "beINSportsMax2.tr",
+      "url": "https://css.d6e3ess6e065r5.help//bm2/tracks-v1a1/mono.m3u8",
+      "check": "unverified-candidate",
+      "provider": "Taraftarium24",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://taraftarium24-246.top/",
+        "Origin": "https://taraftarium24-246.top/"
+      }
+    },
+    {
+      "channelId": "SSport.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivess1.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "SSport.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/ssport1/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "SSport.tr",
+      "url": "https://css.d6e3ess6e065r5.help//ss/tracks-v1a1/mono.m3u8",
+      "check": "unverified-candidate",
+      "provider": "Taraftarium24",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://taraftarium24-246.top/",
+        "Origin": "https://taraftarium24-246.top/"
+      }
+    },
+    {
+      "channelId": "SSport2.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivess2.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "SSport2.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/ssport2/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "SSport2.tr",
+      "url": "https://css.d6e3ess6e065r5.help//ss2/tracks-v1a1/mono.m3u8",
+      "check": "unverified-candidate",
+      "provider": "Taraftarium24",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://taraftarium24-246.top/",
+        "Origin": "https://taraftarium24-246.top/"
+      }
+    },
+    {
+      "channelId": "SSportPlus.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivessplus1.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "SSportPlus.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/ssport1/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "TivibuSpor.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivets.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "TivibuSpor.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/tivibu1/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "TivibuSpor1.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivets1.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "TivibuSpor1.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/tivibu1/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "TivibuSpor2.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivets2.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "TivibuSpor2.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/tivibu2/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "TivibuSpor3.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivets3.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "TivibuSpor3.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/tivibu3/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "TivibuSpor4.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivets4.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "TivibuSpor4.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/tivibu4/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "SmartSpor1.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivesm1.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "SmartSpor1.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/sporsmart/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "SmartSpor2.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivesm2.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "SmartSpor2.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/sporsmart2/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "EuroSport1.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivees1.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "EuroSport2.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivees2.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "ExxenTV.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamliveexn.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "ExxenSports1.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamliveexn1.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "ExxenSports2.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamliveexn2.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "ExxenSports3.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamliveexn3.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "ExxenSports4.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamliveexn4.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "ExxenSports5.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamliveexn5.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "ExxenSports6.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamliveexn6.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "ExxenSports7.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamliveexn7.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "ExxenSports8.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamliveexn8.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "TabiiSpor.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivetb.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "TabiiSpor1.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivetb1.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "TabiiSpor2.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivetb2.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "TabiiSpor3.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivetb3.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "TabiiSpor4.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivetb4.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "TabiiSpor5.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivetb5.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "TabiiSpor6.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivetb6.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "TabiiSpor7.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivetb7.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "TabiiSpor8.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivetb8.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "NHLNetwork.tr",
+      "url": "https://nhl-firetv.amagi.tv/playlist.m3u8",
+      "check": "unverified-candidate",
+      "provider": "Anthology Spor",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "*/*"
+      }
+    },
+    {
+      "channelId": "UFCNetwork.tr",
+      "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8",
+      "check": "unverified-candidate",
+      "provider": "Anthology Spor",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "*/*"
+      }
+    },
+    {
+      "channelId": "ssportplus1.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivessplus1.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "ssportplus1.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/ssport1/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "ssportplus2.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivessplus1.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "ssportplus2.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/ssport1/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "ssportplus3.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivessplus1.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "ssportplus3.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/ssport1/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "ssportplus4.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivessplus1.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "ssportplus4.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/ssport1/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "ssportplus5.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivessplus1.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "ssportplus5.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/ssport1/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "ssportplus9.tr",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivessplus1.m3u8",
+      "check": "unverified-candidate",
+      "provider": "MahsunSports",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "channelId": "ssportplus9.tr",
+      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/ssport1/index.m3u8",
+      "check": "unverified-candidate",
+      "provider": "AlemdarSport",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://alemdarsport.cfd",
+        "Origin": "https://alemdarsport.cfd"
+      }
+    },
+    {
+      "channelId": "beINSportsMax1.tr",
+      "url": "https://css.d6e3ess4e065k2.help//bm1/tracks-v1a1/mono.m3u8",
+      "check": "unverified-candidate",
+      "provider": "Taraftarium24 API (2026-11-30)",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://www.taraftarium24-247.top/",
+        "Origin": "https://www.taraftarium24-247.top"
+      }
+    },
+    {
+      "channelId": "beINSportsMax2.tr",
+      "url": "https://css.d6e3ess4e065k2.help//bm2/tracks-v1a1/mono.m3u8",
+      "check": "unverified-candidate",
+      "provider": "Taraftarium24 API (2026-11-30)",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://www.taraftarium24-247.top/",
+        "Origin": "https://www.taraftarium24-247.top"
+      }
+    }
+  ]
+}
