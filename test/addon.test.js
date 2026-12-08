@@ -102,3 +102,9 @@ test('probe diagnostics classify errors without preserving stderr or credentials
  let n=0;const result=await probeWithRetry(source('TRT1.tr','https://example.com/a.m3u8'),async()=>({status:'inconclusive',reason:++n===1?'connection-or-io':'unsupported-option'}));
  assert.deepEqual(result.attemptDetails,[{status:'inconclusive',reason:'connection-or-io'},{status:'inconclusive',reason:'unsupported-option'}]);
 });
+
+test('Alemdar S Sport feed is not assigned to distinct S Sport Plus channels',()=>{
+ const sources=require('../data/sports-candidates.json').sources;
+ const mismatch=sources.filter(s=>s.provider==='AlemdarSport' && /^ssportplus(?:\d+)?\.tr$/i.test(s.channelId) && new URL(s.url).pathname.includes('/ssport1/'));
+ assert.deepEqual(mismatch,[]);
+});
